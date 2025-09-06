@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test</title>
+</head>
+<body>
+   <input type="button" value="сложение чисел 5 и 10" onclick="task1()" /> <!--  input - тег  -->
+    <input type="button" value='сложение строк "5" и "10"' onclick="task2()" />
+    <input type="button" value='сложение числа 22 и строки "5"' onclick="task3()" />
+    <input type="button" value='сложение строки "22" и числа 5' onclick="task4()" />
+    <input type="button" value="conclusion" onclick="conclusion()" /> <br />
+    <p><input type="button" value="нахождение остатка деления одного выражения на другое" onclick="math_1()" />
+        <input type="button" value="сравнение числа" onclick="comparisons()" />
+        <input type="button" value="сравниение А и Б" onclick="a_and_b()" />
+        <input type="button" value="день недели" onclick="day_of_week()" />
+        <input type="button" value="системы счисления" onclick="sysschisl()"/>
+        <p><input type="button" value="Демонстрация" onclick="try_catch()" /></p>
+    </p>
+</body>
+    <script>
+        alert('Вас приветствует учебный центр');
+        let name = prompt('Введите имя', 'Имя');
+        alert('Добро пожаловать на наши курсы, ' + name);
+        let answer = confirm('Хотите стать Web-дизайнером?');
+        if (answer == true) {
+            alert('Учите стили CSS и JavaScript!');
+        }
+        else {
+            alert('Упускаете время!');
+        }
+        function math_1() {
+            let x = prompt('Введите число X', 'X');
+            let y = prompt('Введите значение Y', 'Y');
+            let mat_example1 = (35 * y - 25 * x) / 5 + 232;
+            let mat_example2 = 8 * y / x + 5 * x / y - 43;
+            document.write(mat_example1 % mat_example2);
+            alert(mat_example1 % mat_example2);
+        }
+        function task1() {
+            console.log(5 + 10);
+        }
+        function task2() {
+            console.log('5' + '10');
+        }
+        function task3() {
+            let task_3 = 22 + '5';
+            document.write(task_3);
+        }
+        function task4() {
+            let task_4 = '22' + 5;
+            document.write(task_4);
+        }
+        function conclusion() {
+            alert('Результатом сложения строки и числа всегда будет строка');
+        }
+        function comparisons() {
+            let number_1 = prompt('Введите любое число', 'num');
+            ((number_1 < 20 || number_1 > 40) & number_1 != 15 & number_1 % 5 == 0) ? (alert('Правильное значение')) :
+            (alert('Неправильное значение'));
+        }
+        function a_and_b(){
+            let a = prompt('Введите число А', 'A');
+            let b = prompt('Введите число Б', 'Б');
+            (b < a) ? (document.write('A > B')) : (document.write('B > A'));
+        }
+        function day_of_week(){
+            let date = new Date();
+            let dayofweek = date.getDay();          
+            switch(dayofweek){
+                case 0:
+                    alert('Сегодня воскресенье');
+                    break;
+                case 1:
+                    alert('Сегодня понедельник');
+                    break;
+                case 2:
+                    alert('Сегодня вторник');
+                    break;
+                case 3:
+                    alert('Сегодня среда');
+                    break;
+                case 4:
+                    alert('Сегодня четверг');
+                    break;
+                case 5:
+                    alert('Сегодня пятница');
+                    break;
+                case 6:
+                    alert('Сегодня суббота');
+                    break;
+            }
+        }
+        function sysschisl(){
+            let x = 0b110111;
+            let y = 0o67;
+            let z = 0x37;
+            alert(x);
+            alert(y);
+            alert(z); 
+        }
+        function try_catch(){
+            alert('Демонстрация работы конструкции try...catch');
+            try{
+                let give_number = prompt('Введите число от 1 до 7, чтобы не было ошибки в коде.');
+                if ( give_number > 7 || give_number < 1){
+                    throw new Error('Неправильное значение');
+                }                
+                else{
+                    console.log('Число введено верно');
+                }
+            }
+            catch(error_){
+                document.write('this is your error: ', error_);
+            }
+        }
+    </script>
+</html>

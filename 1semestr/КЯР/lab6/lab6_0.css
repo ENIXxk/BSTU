@@ -1,0 +1,22 @@
+body{
+    background-image: url(it_bstu-3340213296.jpeg);
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size:7%;
+    background-attachment:fixed;
+}
+ol li{
+    list-style-image: url(frukti-dla-detei-37-375423777.jpeg);
+}
+#first_header{
+    display: inline-block;
+}
+#first_header img{
+    float: right;
+}
+#second_header{
+    display: inline-block;
+}
+#second_header img{
+    float: left;
+}

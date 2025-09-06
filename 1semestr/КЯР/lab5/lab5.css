@@ -1,0 +1,38 @@
+table{
+    border: 5px groove lime;
+    border-spacing: 0px;
+    border-collapse: collapse;
+    margin: auto;
+}
+caption{
+    size: 3em;
+    text-align: center;
+}
+table td{
+    border:2px solid cadetblue;
+    text-align: center;
+}
+table th{
+    color:beige;
+    background-color: darkblue;
+}
+table td:nth-child(2){
+    background-color:aquamarine;
+}
+table td:nth-child(3){
+    background-color:#00BFf0; 
+}
+table td:nth-child(4){
+    background-color: green;
+}
+table td:nth-child(5){
+    background-color: darkgoldenrod;
+}
+table td:nth-child(6){
+    background-color: rgb(184, 6, 6);
+}
+.headertabel{
+    margin-bottom: 0cm;
+    text-align: center;
+    font-size: 1.2em;
+}

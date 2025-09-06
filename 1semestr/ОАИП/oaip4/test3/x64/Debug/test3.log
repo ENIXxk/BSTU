@@ -1,0 +1,3 @@
+﻿  main_2.cpp
+D:\labs\ОАИП\oaip4\test3\main_2.cpp(4,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  test3.vcxproj -> D:\labs\ОАИП\oaip4\Shmatlab№4\x64\Debug\test3.exe

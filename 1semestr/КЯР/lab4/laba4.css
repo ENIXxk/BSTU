@@ -1,0 +1,66 @@
+.div_main{
+    display: inline-block;
+}
+.letter_R{
+    display: inline-block;
+    border: 5px outset red;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+.letter_G{
+    display: inline-block;
+    border: 5px dashed green;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+.letter_B{
+    display: inline-block;
+    border: 5px dotted blue;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+.letter_C{
+    display: inline-block;
+    border: 5px double lightskyblue;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+.letter_M{
+    display: inline-block;
+    border: 5px groove rgb(206, 30, 206);
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+.letter_Y{
+    display: inline-block;
+    border: 5px inset yellow;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+.letter_K{
+    display: inline-block ;
+    border: 5px solid black;
+    margin: 10px 10px 10px 10px;
+    padding: 10px 10px 10px 10px;
+}
+p span{
+    display: block;
+    margin: 5px;
+    padding: 5px;
+    background-color: #FFA500;
+    border: 2px solid #FF4500
+}
+ .p_0{
+    border: 2px solid #FF7F50;
+    width: 400px;
+    align-self: center;
+}
+.p_1{
+    border: 5px solid red;
+    box-shadow:inset 2px 2px 8px 8px rgba(0,0,0,0.5);
+    border-radius: 20px/40px;
+    overflow: auto;
+}
+.p_2{
+    border: 5px solid #FF6347;
+}

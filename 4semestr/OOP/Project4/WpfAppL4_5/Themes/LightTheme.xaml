@@ -1,0 +1,15 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+    <!-- Base colors -->
+    <SolidColorBrush x:Key="PrimaryColor" Color="#2C3E50"/>
+    <SolidColorBrush x:Key="SecondaryColor" Color="#34495E"/>
+    <SolidColorBrush x:Key="AccentColor" Color="#3498DB"/>
+    <SolidColorBrush x:Key="BackgroundColor" Color="#ECF0F1"/>
+    <SolidColorBrush x:Key="ButtonHoverColor" Color="#2980B9"/>
+    <SolidColorBrush x:Key="TextColor" Color="#2C3E50"/>
+    <SolidColorBrush x:Key="ProfileColor" Color = "#FF81D8EE"/>
+
+    <!-- Specific elements -->
+    <SolidColorBrush x:Key="GameItemBackground" Color="White"/>
+    <SolidColorBrush x:Key="GameItemHoverBackground" Color="#FAFAFA"/>
+</ResourceDictionary>

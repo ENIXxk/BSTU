@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        form input{
+            display: block;
+        }
+        form *{
+            padding: 5px;
+            margin: 7px;
+        }
+        .radio{
+            font-weight: bold;
+            margin: 0;
+        }
+        .radio *{
+            display: inline;
+        }
+        .checks *{
+            display: inline;
+        }
+        .buttons *{
+            margin-top: 21px;
+            display: inline;
+        }
+    </style>
+</head>
+<body>
+    <form name="main">
+        <textarea name="textar" rows="3" cols="12">Факультет информационных систем</textarea>
+        <input type="text" name="surname" value="Фамилия">
+        <input type="text" name="name" value="Имя">
+        <b>Специальность</b> <select name="taska">
+            <option>ИСиТ</option>
+            <option>ПОИТ</option>
+            <option>ПОИБМС</option>
+            <option>ДЭВИ</option>
+        </select>
+        <br>
+        <b>Курс</b>
+        <div class="radio">
+            1<input type="radio" name="choice" value="1"/>
+            2<input type="radio" name="choice" value="2"/>
+            3<input type="radio" name="choice" value="3"/>
+            4<input type="radio" name="choice" value="4"/>
+        </div>
+        <b>Предметы</b>
+        <div class="checks">
+            СД<input name="choice1" type="checkbox" value="СД"/>
+            ОАИП<input name="choice1" type="checkbox" value="ОАИП"/>
+            История<input name="choice1" type="checkbox" value="История"/>
+            Физика<input name="choice1" type="checkbox" value="Физика"/>
+            Математика<input name="choice1" type="checkbox" value="Математика"/>
+        </div>
+        <div class="buttons">
+            <input type="button" value="Submit">
+            <input type="button" value="Reset">
+        </div>
+        <input type="button" value="Напечатать" onclick="print()">
+    </form>
+    <script>
+    function print(){
+        document.write(document.forms[0].elements[0].value + '<br>' +
+        "Студент " + document.forms[0].elements[1].value + " Специальность " + document.forms["main"].taska.value + 
+        " курс " + document.forms[0].choice.value + " должен сдавать следующие предметы:" + '<br>' + document.forms[0].elements["choice1".value]);
+    }
+</script>
+</body>
+
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>forma</title>
+    <link rel="stylesheet" href="lab5_2.css">
+</head>
+<body>
+    <form id="forma">
+        <fieldset>
+            <legend>Регистрация постоянного клиента</legend>
+            <label>Фамилия:</label><input type="text"></br>
+            <label>Имя:</label><input type="text"></br>
+            <label>Отчество:</label><input type="text"></br>
+            <label>Ваш возраст: </label><input type="number"></br>
+            <label>Пол: </label><input type="checkbox">Мужской
+            <input type="checkbox">Женский</br>
+            <label>Email: </label><input type="text"></br>
+            <label>Страна проживания</label><input type="text"></br>
+            <label>Откуда вы узнали о нас?</label>
+            <select  form="forma">
+                <option selected>Выберите значение</option>
+                <option>Значение 1</option>
+                <option>Значение 2</option>
+                <option>Значение 3</option>
+            </select></br>
+            <label >Дата заполнения</label><input class="date" type="date">
+            <footer>
+                <input type="button" value="Регистрация">
+                <input type="button" value="Отмена">
+            </footer>
+        </fieldset>
+    </form>
+    <!-- <script>
+        function cancel(){
+            document.replaceChild(document.getElementsByTagName("label"), " ");
+        }
+    </script> -->
+</body>
+</html>

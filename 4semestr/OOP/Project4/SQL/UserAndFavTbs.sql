@@ -1,0 +1,14 @@
+CREATE TABLE Users (
+    IdU INT IDENTITY(1,1) PRIMARY KEY,
+    MailAddr NVARCHAR(50) NOT NULL UNIQUE,
+    Passw NVARCHAR(255) NOT NULL
+);
+
+CREATE TABLE FavoriteGames (
+    IdF INT IDENTITY(1,1) PRIMARY KEY,
+    UserId INT NOT NULL,
+    GameId INT NOT NULL,
+    FOREIGN KEY (UserId) REFERENCES Users(IdU),
+    FOREIGN KEY (GameId) REFERENCES All_Games(Id)
+);
+select * from users;

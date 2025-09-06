@@ -1,0 +1,88 @@
+@import url(bluefont.css) (min-width: 480px) and (max-width: 720px);
+.header{
+    display: flex;
+    border: 2px solid black;
+    justify-content: center;
+    flex-basis: 500px;
+}
+.burger{
+    position: relative;
+    right: -35%;
+}
+.elements{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+}
+.item{
+    padding: 10px;
+    border: 2px solid black;
+    font-size: 25px;
+    width: 30%;
+}
+
+.item1, .item3 {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+iframe, audio {
+    width: 100%;
+
+}
+
+@media(min-width: 0){
+    .elements{
+        flex-direction: column;
+    }
+    .item {
+        width: 100%;
+        margin-bottom: 5px;
+    }
+    
+}
+
+@media(min-width: 720px){
+    .elements{
+        flex-direction: row;
+    }
+    .item {
+        width: 30%;
+    }
+    .burger{
+        display: none;
+    }
+}
+
+/* fffffff */
+
+.figures{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 20px;
+    /* border: 7px solid purple;
+    align-self: center; */
+}
+.figures figure{
+    border: 2px solid palevioletred;
+    justify-content: center;
+    width: 470px;
+    height: 240px;
+    text-align: center;
+}
+img{
+    width: 450px;
+    height: 212px;
+}
+
+/* fffffff */
+
+@media(max-width: 1280px) and (min-width: 0px){
+    figure{
+        width: 100%;
+        height: 100%;
+    }
+}

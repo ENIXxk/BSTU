@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\labs\2semestr\СД\lab7\Laba№7\Source.cpp(19,8): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+D:\labs\2semestr\СД\lab7\Laba№7\Source.cpp(152,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Laba№7.vcxproj -> D:\labs\2semestr\СД\lab7\Laba№7\x64\Debug\Laba№7.exe

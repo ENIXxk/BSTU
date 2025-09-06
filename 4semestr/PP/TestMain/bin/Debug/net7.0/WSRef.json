@@ -1,0 +1,148 @@
+{
+  "$id": "1",
+  "$values": [
+    {
+      "$id": "2",
+      "Id": 1,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "3",
+        "$values": []
+      }
+    },
+    {
+      "$id": "4",
+      "Id": 2,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "5",
+        "$values": []
+      }
+    },
+    {
+      "$id": "6",
+      "Id": 3,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "7",
+        "$values": []
+      }
+    },
+    {
+      "$id": "8",
+      "Id": 4,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "9",
+        "$values": []
+      }
+    },
+    {
+      "$id": "10",
+      "Id": 5,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "11",
+        "$values": []
+      }
+    },
+    {
+      "$id": "12",
+      "Id": 6,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "13",
+        "$values": []
+      }
+    },
+    {
+      "$id": "14",
+      "Id": 7,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "15",
+        "$values": []
+      }
+    },
+    {
+      "$id": "16",
+      "Id": 8,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "17",
+        "$values": []
+      }
+    },
+    {
+      "$id": "18",
+      "Id": 9,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "19",
+        "$values": []
+      }
+    },
+    {
+      "$id": "20",
+      "Id": 10,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "21",
+        "$values": []
+      }
+    },
+    {
+      "$id": "22",
+      "Id": 11,
+      "Url": "https://example.org",
+      "Description": "JSON Test link",
+      "Plus": 0,
+      "Minus": 0,
+      "Comments": {
+        "$id": "23",
+        "$values": [
+          {
+            "$id": "24",
+            "Id": 1,
+            "Stamp": "2025-03-18T15:59:30.8438593+03:00",
+            "Commtext": "Test comment for JSON",
+            "WSrefId": 11,
+            "WSref": {
+              "$ref": "22"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

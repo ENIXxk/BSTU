@@ -1,0 +1,58 @@
+--task1
+select max(value) from v$sga;
+
+--task2
+select pool, bytes from v$sgastat;
+
+--task3
+select component, granule_size from v$sga_dynamic_components;
+
+--task4
+select name, bytes from v$sgastat where name = 'free memory';
+
+--task5
+show parameter sga_target;
+show parameter sga_max_size;
+
+--task6
+select name, block_size, size_for_estimate from v$db_cache_advice where name in ('KEEP', 'DEFAULT', 'RECYCLE');
+
+--task7
+create table Table1(ID int primary key, Sstring varchar(100));
+alter table Table1 Storage(BUFFER_POOL KEEP);
+select segment_name, tablespace_name, buffer_pool from dba_segments where segment_name = 'TABLE1';
+
+--task8
+create table Table2(ID int primary key, Sstring varchar(100));
+alter table Table2 Storage(BUFFER_POOL DEFAULT);
+select segment_name, tablespace_name, buffer_pool from dba_segments where segment_name = 'TABLE2';
+
+--task9
+select value from v$parameter where name = 'log_buffer';
+
+--task10
+select name, pool,  bytes from v$sgastat where name = 'free memory';
+
+--task11
+select username, server from v$session;
+
+--task12
+select name, description from v$bgprocess;
+
+--task13
+select * from v$process;
+
+--task14
+select name from v$bgprocess where name like 'DBW%';
+
+--task15
+select name from v$services;
+
+--task16
+select name, value from v$parameter where name like 'dispatcher%';
+
+--task17
+--!ps -ef | grep tnslsnr
+
+--task18
+-- u01/oracle/product/version/db_1/network/admin

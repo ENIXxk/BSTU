@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\labs\2semestr\СД\lab1\Laba№1\Source.cpp(82,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Laba№1.vcxproj -> D:\labs\2semestr\СД\lab1\Laba№1\x64\Debug\Laba№1.exe

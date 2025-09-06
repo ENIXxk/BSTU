@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="button" value="Задание №1_0" onclick="task1_0()">
+    <input type="button" value="Задание №1_1" onclick="task1_1()">
+    <input type="button" value="Задание №1_2" onclick="task1_2()">
+    <input type="button" value="Задание №1_3" onclick="task1_3()">
+    <input type="button" value="Задание №2" onclick="task2()">
+</body>
+<script>
+    let firstwind;
+    function task1_0(){
+        firstwind = window.open("", "firstone", "width=300, height=200");
+        firstwind.document.write("SOME TEXT" + '<br>');
+        firstwind.document.write("NAME OF THE WINDOW: " + firstwind.name);
+    }
+    let secondwind;
+    function task1_1(){
+        secondwind = window.open("", "secondone", "width=500, height=400");
+        secondwind.document.write("SOME TEXT" + '<br>');
+        secondwind.document.write("NAME OF THE WINDOW: " + secondwind.name);
+    }
+    function task1_2(){
+        firstwind.close();
+    }
+    function task1_3(){
+        secondwind.close();
+    }
+    function task2(){
+        document.write("<table border = '1'>");
+            document.write("<tr><th> Свойство </th><th> Значение </th></tr>");
+            document.write("<tr> <td>Вся инфа о браузере</td><td>" + navigator.userAgent +  "</td> </tr>");
+            document.write("<tr> <td>Версия браузера</td><td>" + navigator.appVersion +  "</td> </tr>");
+            document.write("<tr> <td>Название браузера</td><td>" + navigator.appName +  "</td> </tr>");
+            document.write("<tr> <td>Кодовое название браузера</td><td>" + navigator.appCodeName +  "</td> </tr>");
+            document.write("<tr> <td>ОС пользователя</td><td>" + navigator.platform +  "</td> </tr>");
+            document.write("<tr> <td>Включена ли поддержка Java</td><td>" + navigator.javaEnabled() +  "</td> </tr>");
+            document.write("<tr> <td>Ширина и высота экрана</td><td>" + "Ширина: " + screen.width + " Высота: " + screen.height + "</td> </tr>");
+        document.write("</table>");
+    }
+</script>
+</html>

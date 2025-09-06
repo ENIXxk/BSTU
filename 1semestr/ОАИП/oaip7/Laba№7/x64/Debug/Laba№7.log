@@ -1,0 +1,3 @@
+﻿  test.cpp
+D:\labs\ОАИП\oaip7\Laba№7\test.cpp(2,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Laba№7.vcxproj -> D:\labs\ОАИП\oaip7\Laba№7\x64\Debug\Laba№7.exe

@@ -1,0 +1,44 @@
+#first{
+    display: block;
+    border-left: 5px solid brown;
+    border-bottom: 5px solid yellow;
+    border-right: 5px solid darkblue;
+    border-top: 5px solid orange;
+}
+#second{    
+    display: block;
+    border-left: 5px solid #007BA7;
+    border-right: 5px solid #007BA7;
+}
+#third{
+    display: block;
+    border: 5px dotted blue;
+    border-top: 5px solid rgb(229, 43, 80);
+}
+#fourth{
+    border: 1px dotted orange;
+}
+#fifth{
+    border: 2px dotted darkred;
+    border-top: 2px solid darkblue;
+    border-bottom: 2px solid darkblue;
+}
+#sixth{
+    border: 5px double #B3446C;
+}
+#seventh{
+    border-top: 1px dashed #808000;
+    border-bottom: 3px solid #FF7518; 
+}
+#eighth{
+    border-left: 3px double #CC7722;
+    border-bottom: 3px double #CC7722; 
+}
+#ninth{
+    border-top: 3px ridge #B5A642 ;
+    border-right: 3px ridge #B5A642; 
+}
+#tenth{
+    border: 5px dotted rgb(0, 40, 0);
+    border-top-style: none;
+}

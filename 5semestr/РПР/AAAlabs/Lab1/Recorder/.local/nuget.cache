@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "dgSpecHash": "ag3hCpo4OC8=",
+  "success": false,
+  "projectFilePath": "D:\\labs\\5semestr\\РПР\\AAAlabs\\Lab1\\Recorder\\.local\\",
+  "expectedPackageFiles": [],
+  "logs": [
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "filePath": "D:\\labs\\5semestr\\РПР\\AAAlabs\\Lab1\\Recorder\\.local",
+      "message": "Failed to download package 'UiPath.25.6.140.65296' from 'https://pkgs.dev.azure.com/uipath/5b98d55c-1b14-4a03-893f-7a59746f1246/_packaging/1c781268-d43d-45ab-9dfc-0151a1c740b7/nuget/v3/flat2/uipath/25.6.140.65296/uipath.25.6.140.65296.nupkg'.\r\nThe download of 'https://pkgs.dev.azure.com/uipath/5b98d55c-1b14-4a03-893f-7a59746f1246/_packaging/1c781268-d43d-45ab-9dfc-0151a1c740b7/nuget/v3/flat2/uipath/25.6.140.65296/uipath.25.6.140.65296.nupkg' timed out because no data was received for 60000ms.\r\n  Exception of type 'System.TimeoutException' was thrown."
+    },
+    {
+      "code": "Undefined",
+      "level": "Error",
+      "filePath": "D:\\labs\\5semestr\\РПР\\AAAlabs\\Lab1\\Recorder\\.local",
+      "message": "The feed 'https://pkgs.dev.azure.com/uipath/Public.Feeds/_packaging/UiPath-Official/nuget/v3/index.json [https://pkgs.dev.azure.com/uipath/Public.Feeds/_packaging/UiPath-Official/nuget/v3/index.json]' lists package 'UiPath.25.6.140.65296' but multiple attempts to download the nupkg have failed. The feed is either invalid or required packages were removed while the current operation was in progress. Verify the package exists on the feed and try again."
+    }
+  ]
+}

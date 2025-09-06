@@ -1,0 +1,5 @@
+﻿  main_0.cpp
+D:\labs\ОАИП\oaip6\task_0\main_0.cpp(2,12): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\oaip6\task_0\main_0.cpp(5,11): warning C4305: =: усечение из "double" в "float"
+D:\labs\ОАИП\oaip6\task_0\main_0.cpp(9,9): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  task_0.vcxproj -> D:\labs\ОАИП\oaip6\Laba№6\x64\Debug\test_0.exe

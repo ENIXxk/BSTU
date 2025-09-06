@@ -1,0 +1,32 @@
+--task 1
+show parameter spfile;
+--task 2
+--ls -l /u01/app/oracle/product/version/db_1/dbs/spfileorclcdb.ora
+--task 3
+create pfile='/u01/app/oracle/product/version/db_1/dbs/SAS_PFILE.ora' from spfile;
+--ls -l /u01/app/oracle/product/version/db_1/dbs/SAS_PFILE.ora
+--task 4
+--nano /u01/app/oracle/product/version/db_1/dbs/SAS_PFILE.ora
+--task5
+create spfile='/u01/app/oracle/product/version/db_1/dbs/spfileorclcdb.ora' from pfile='/u01/app/oracle/product/version/db_1/dbs/SAS_PFILE.ora';
+--task 6
+--shutdown immediate;
+--startup pfile='/u01/app/oracle/product/version/db_1/dbs/SAS_PFILE.ora';
+show parameter sga_target;
+--tasl 7
+alter system set sga_target=800m;
+--task8
+show parameter control_files;
+--taask 9
+alter system set control_files = '/u01/app/oracle/oradata/ORCLCDB/control01.ctl', '/u01/app/oracle/fast_recovery_area/ORCLCDB/control02';
+--task 10
+select * from v$pwfile_users;
+--task 11
+--cd /u01/app/oracle/product/version/db_1/dbs
+--ls -l orapworclcdb
+--task 12
+select * from v$diag_info;
+--task 13
+--/u01/app/oracle/diag/rdbms/orclcdb/ORCLCDB/alert
+--task 14
+-- /u01/app/oracle/diag/rdbms/orclcdb/ORCLCDB/trace

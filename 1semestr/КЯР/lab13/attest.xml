@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="just.xsl"?>
+<main>
+    <header>Аттестация КЯР 1-1</header>
+    <attest>
+        <students>
+            <student>Башинский</student>
+            <student>Гацевич</student>
+            <student>Жарский</student>
+            <student>Жук</student>
+            <student>Жуковский</student>
+            <student>Корсиков</student>
+            <student>Круцкий</student>
+            <student>Крупкевич</student>
+            <student>Лысюк</student>
+            <student>Макарчиков</student>
+            <student>Пахальчук</student>
+            <student>Туцкая</student>
+            <student>Шмат</student>
+        </students>
+        <grades>
+            <grade>2</grade>
+            <grade>10</grade>
+            <grade>8</grade>
+            <grade>9</grade>
+            <grade>10</grade>
+            <grade>8</grade>
+            <grade>4</grade>
+            <grade>6</grade>
+            <grade>4</grade>
+            <grade>4</grade>
+            <grade>8</grade>
+            <grade>10</grade>
+            <grade>8</grade>
+        </grades>
+    </attest>
+</main>

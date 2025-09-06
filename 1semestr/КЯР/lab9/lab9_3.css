@@ -1,0 +1,32 @@
+.grid{
+    display: grid;
+    grid-template-areas: 
+    "a b b"
+    "a c d"
+    "e e e"
+    ;
+    gap: 5px;
+    grid-template-columns: 0.2fr 1fr 1fr 1fr 1fr;
+    grid-template-rows: 8fr 8fr 1fr;
+}
+.grid div{
+    background-color: bisque;
+}
+
+
+
+.grid1{
+    margin-top: 100px;
+    display: grid;
+    grid-template-areas: 
+    "a a a"
+    "b c d"
+    "e e e"
+    ;
+    gap: 5px;
+    grid-template-columns: 0.3fr 2fr 2fr 2fr 2fr;
+    grid-template-rows: 1fr 10fr 1fr;
+}
+.grid1 div{
+    background-color: aquamarine;
+}

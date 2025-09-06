@@ -1,0 +1,123 @@
+SELECT * FROM TEACHER;
+--task1
+ALTER TABLE TEACHER ADD (BIRTHDAY DATE, SALARY NUMBER);
+
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('22-11-1975', 'DD-MM-YYYY'), SALARY = 55000 WHERE TEACHER = 'СМЛВ';
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('08-03-1982', 'DD-MM-YYYY'), SALARY = 60000 WHERE TEACHER = 'УРБ';
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('30-09-1978', 'DD-MM-YYYY'), SALARY = 45000 WHERE TEACHER = 'ДДК';
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('14-07-1985', 'DD-MM-YYYY'), SALARY = 52000 WHERE TEACHER = 'МХВ';
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('15-05-1990', 'DD-MM-YYYY'), SALARY = 52000 WHERE TEACHER = 'ЖРСК';
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('16-06-2025', 'DD-MM-YYYY'), SALARY = 52000 WHERE TEACHER = 'ГРМН';
+UPDATE TEACHER SET BIRTHDAY = TO_DATE('16-06-1986', 'DD-MM-YYYY'), SALARY = 52000 WHERE TEACHER = 'ЛЩНК';
+
+COMMIT;
+--task2
+SELECT TEACHER_NAME AS "Фамилия И.О."
+FROM TEACHER
+WHERE TO_CHAR(BIRTHDAY, 'D') = '2';
+
+--task3
+DROP VIEW next_month_birthdays;
+CREATE VIEW NEXT_MONTH_BIRTHDAYS AS
+SELECT TEACHER_NAME, TO_CHAR(BIRTHDAY, 'DD/MM/YYYY') AS BIRTHDAY_FORMATTED
+FROM TEACHER
+WHERE TO_CHAR(BIRTHDAY, 'MM') = TO_CHAR(ADD_MONTHS(SYSDATE, 1), 'MM');
+
+SELECT * FROM next_month_birthdays;
+
+--task4
+CREATE VIEW TEACHERS_BY_MONTH AS
+SELECT TO_CHAR(BIRTHDAY, 'Month', 'NLS_DATE_LANGUAGE=RUSSIAN') AS MONTH_NAME, COUNT(*) AS TEACHER_COUNT
+FROM TEACHER
+GROUP BY TO_CHAR(BIRTHDAY, 'Month', 'NLS_DATE_LANGUAGE=RUSSIAN');
+SELECT * FROM TEACHERS_BY_MONTH;
+
+--task5
+DECLARE
+    CURSOR jubilee_teachers IS
+        SELECT TEACHER_NAME, EXTRACT(YEAR FROM SYSDATE) - EXTRACT(YEAR FROM BIRTHDAY) + 1 AS AGE
+        FROM TEACHER
+        WHERE MOD(EXTRACT(YEAR FROM SYSDATE) - EXTRACT(YEAR FROM BIRTHDAY) + 1, 10) = 0;
+BEGIN
+    FOR teacher IN jubilee_teachers LOOP
+        DBMS_OUTPUT.PUT_LINE(teacher.TEACHER_NAME || ' - ' || teacher.AGE || ' лет');
+    END LOOP;
+END;
+
+--task6
+DECLARE
+    CURSOR avg_salary_by_department IS
+        SELECT PULPIT, FLOOR(AVG(SALARY)) AS AVG_SALARY
+        FROM TEACHER
+        GROUP BY PULPIT;
+BEGIN
+    FOR dept IN avg_salary_by_department LOOP
+        DBMS_OUTPUT.PUT_LINE(dept.PULPIT || ' - ' || dept.AVG_SALARY);
+    END LOOP;
+END;
+
+--task7
+DECLARE
+    numerator NUMBER := 10;
+    denominator NUMBER := 3;
+    result NUMBER;
+BEGIN
+    IF denominator = 0 THEN
+        DBMS_OUTPUT.PUT_LINE('Ошибка: Деление на ноль не допускается');
+    ELSE
+        result := numerator / denominator;
+        DBMS_OUTPUT.PUT_LINE('Результат: ' || result);
+    END IF;
+EXCEPTION
+    WHEN ZERO_DIVIDE THEN
+        DBMS_OUTPUT.PUT_LINE('Ошибка: Деление на ноль');
+END;
+
+--task8
+DECLARE
+    teacher_name VARCHAR2(100);
+    teacher_code TEACHER.TEACHER%TYPE := 'СМЛВ';
+BEGIN
+    SELECT TEACHER_NAME INTO teacher_name
+    FROM TEACHER
+    WHERE TEACHER = teacher_code;
+    DBMS_OUTPUT.PUT_LINE(teacher_name);
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        DBMS_OUTPUT.PUT_LINE('Преподаватель не найден!');
+END;
+
+--task9
+
+DECLARE
+    my_exception EXCEPTION;
+    PRAGMA EXCEPTION_INIT(my_exception, -20001);
+BEGIN
+    DECLARE
+        inner_exception EXCEPTION;
+        PRAGMA EXCEPTION_INIT(nested_exception, -20001);
+    BEGIN
+        RAISE inner_exception;
+    EXCEPTION
+        WHEN inner_exception THEN
+            DBMS_OUTPUT.PUT_LINE('Исключение во вложенном блоке');
+            RAISE;
+    END;
+EXCEPTION
+    WHEN my_exception THEN
+        DBMS_OUTPUT.PUT_LINE('Исключение в основном блоке');
+END;
+
+--task10
+DECLARE
+    max_salary NUMBER;
+BEGIN
+    SELECT MAX(SALARY) INTO max_salary
+    FROM TEACHER WHERE TEACHER.TEACHER = 'fgg'; 
+    DBMS_OUTPUT.PUT_LINE('Максимальная зарплата: ' || max_salary);
+EXCEPTION
+    WHEN NO_DATA_FOUND THEN
+        DBMS_OUTPUT.PUT_LINE('Данные не найдены');
+END;
+
+

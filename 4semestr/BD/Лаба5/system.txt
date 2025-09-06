@@ -1,0 +1,27 @@
+--task1
+select tablespace_name from dba_tablespaces;
+--task2
+create user SAS identified by password123;
+grant create session to SAS;      
+grant create table to SAS;         
+grant unlimited tablespace TO SAS;
+create tablespace SAS_QDATA datafile '/home/oracle/Desktop/labs/laba5/SAS_QDATA1.dbf' size 10m offline;
+alter tablespace SAS_QDATA online;
+alter user SAS quota 2m on SAS_QDATA;
+--task3
+select segment_name, segment_type, bytes from dba_segments where tablespace_name = ' SAS_QDATA';
+--task4
+select segment_name, segment_type from dba_segments where owner = 'SAS';
+--task5
+select segment_name, segment_type from dba_segments where tablespace_name = 'SAS_QDATA';
+--task6
+drop table SAS_T1;--in SAS_CONNECT
+--task7
+select object_name, original_name, type from user_recyclebin;--in SAS_CONNECT
+--task8
+--task9
+--task10
+select segment_name, extents, blocks, bytes from dba_segments where owner = 'SAS';
+--task11
+select segment_name, tablespace_name, extent_id from dba_extents;
+--task12

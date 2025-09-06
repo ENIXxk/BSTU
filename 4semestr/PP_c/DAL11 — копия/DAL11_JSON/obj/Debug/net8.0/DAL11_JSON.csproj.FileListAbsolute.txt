@@ -1,0 +1,54 @@
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.deps.json
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.dll
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.pdb
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.AssemblyReference.cache
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.GeneratedMSBuildEditorConfig.editorconfig
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfoInputs.cache
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfo.cs
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.CoreCompileInputs.cache
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.dll
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\refint\DAL11_JSON.dll
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.pdb
+D:\Yes\Уник\2 курс\4 сем\Паттерны\Лабы\DAL11\DAL11_JSON\obj\Debug\net8.0\ref\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.deps.json
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.pdb
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.AssemblyReference.cache
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfoInputs.cache
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfo.cs
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.CoreCompileInputs.cache
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\refint\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.pdb
+C:\Users\makarchikov\Desktop\DAL11\DAL11_JSON\obj\Debug\net8.0\ref\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.deps.json
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.pdb
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\REPO11.dll
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\REPO11.pdb
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.AssemblyReference.cache
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfoInputs.cache
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfo.cs
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.CoreCompileInputs.cache
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.Up2Date
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\refint\DAL11_JSON.dll
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.pdb
+C:\Users\makarchikov\Desktop\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\ref\DAL11_JSON.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.deps.json
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\DAL11_JSON.pdb
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\REPO11.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\bin\Debug\net8.0\REPO11.pdb
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.AssemblyReference.cache
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfoInputs.cache
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.AssemblyInfo.cs
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.csproj.Up2Date
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\refint\DAL11_JSON.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\DAL11_JSON.pdb
+D:\labs\4semestr\PP_c\DAL11 — копия\DAL11_JSON\obj\Debug\net8.0\ref\DAL11_JSON.dll

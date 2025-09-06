@@ -1,0 +1,3 @@
+﻿  mainn.cpp
+D:\labs\ОАИП\oaip4\labapr_1\mainn.cpp(4,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  labapr_1.vcxproj -> D:\labs\ОАИП\oaip4\Shmatlab№4\x64\Debug\labapr_1.exe

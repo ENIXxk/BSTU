@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script>
+            function name1(){
+                var name = prompt('Введите имя', 'Имя');
+                document.write('Добро пожаловать на наши курсы, ', name);
+            }                 
+            function question(){
+                var answer = confirm('Хотите стать Web-дизайнером?');
+                if (answer == true)
+                {document.write('Учите стили CSS и JavaScript!');
+                }
+                else
+                {document.write('Упускаете время!');
+                }
+            }
+        </script>
+    </head>
+    <body>
+    <input type="button" value="вопрос" onclick="question()" />
+    <input type="button" value="Вас зовут " onclick="name1()" /> <br></br>
+    
+    </body>
+</html>

@@ -1,0 +1,6 @@
+﻿  Source.cpp
+D:\labs\ОАИП\a.dops\Laba№16_dop\Laba№16_dop0.1\Source.cpp(29,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№16_dop\Laba№16_dop0.1\Source.cpp(34,54): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№16_dop\Laba№16_dop0.1\Source.cpp(46,46): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№16_dop\Laba№16_dop0.1\Source.cpp(51,46): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  Laba№16_dop0.1.vcxproj -> D:\labs\ОАИП\a.dops\Laba№16_dop\Laba№16_dop\x64\Debug\Laba№16_dop0.1.exe

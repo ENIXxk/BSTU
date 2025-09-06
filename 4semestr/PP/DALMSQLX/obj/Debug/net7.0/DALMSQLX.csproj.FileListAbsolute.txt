@@ -1,0 +1,12 @@
+D:\labs\4semestr\PP\DALMSQLX\bin\Debug\net7.0\DALMSQLX.deps.json
+D:\labs\4semestr\PP\DALMSQLX\bin\Debug\net7.0\DALMSQLX.dll
+D:\labs\4semestr\PP\DALMSQLX\bin\Debug\net7.0\DALMSQLX.pdb
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.csproj.AssemblyReference.cache
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.AssemblyInfoInputs.cache
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.AssemblyInfo.cs
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.dll
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\refint\DALMSQLX.dll
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\DALMSQLX.pdb
+D:\labs\4semestr\PP\DALMSQLX\obj\Debug\net7.0\ref\DALMSQLX.dll

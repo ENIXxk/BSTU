@@ -1,0 +1,55 @@
+[
+  {
+    "TypeComp": "\u0420\u0430\u0431\u043E\u0447\u0430\u044F \u0441\u0442\u0430\u043D\u0446\u0438\u044F",
+    "GraphCard": "AMD Radeon RX 6600. ",
+    "RAMType": "DDR3",
+    "RAMSize": 10,
+    "buyDate": "2025-02-26T19:02:07.3804223+03:00",
+    "ROMType": "SSD",
+    "ROMSize": 1622,
+    "Processor": {
+      "Manufacturer": "intel",
+      "Series": "Xeon",
+      "CoreCount": 4,
+      "BaseFrequency": "2.5 \u0413\u0433\u0446",
+      "MaxFrequency": "2.5 \u0413\u0433\u0446",
+      "ArchitectureBitness": "x64",
+      "CacheL1": "32 \u041A\u0411",
+      "CacheL2": "1024 \u041A\u0411",
+      "CacheL3": "16 \u041C\u0411"
+    },
+    "Cost": 2324.4
+  },
+  {
+    "TypeComp": "\u041D\u043E\u0443\u0442\u0431\u0443\u043A",
+    "GraphCard": "AMD Radeon RX 6600. ",
+    "RAMType": "DDR3",
+    "RAMSize": 10,
+    "buyDate": "2025-02-26T19:02:07.3804223+03:00",
+    "ROMType": "SSD",
+    "ROMSize": 1363,
+    "Processor": {
+      "Manufacturer": "intel",
+      "Series": "Xeon",
+      "CoreCount": 4,
+      "BaseFrequency": "2.5 \u0413\u0433\u0446",
+      "MaxFrequency": "2.5 \u0413\u0433\u0446",
+      "ArchitectureBitness": "x64",
+      "CacheL1": "32 \u041A\u0411",
+      "CacheL2": "1024 \u041A\u0411",
+      "CacheL3": "16 \u041C\u0411"
+    },
+    "Cost": 1772.6
+  },
+  {
+    "TypeComp": "\u041D\u043E\u0443\u0442\u0431\u0443\u043A",
+    "GraphCard": "Unknown",
+    "RAMType": "DDR4",
+    "RAMSize": 29,
+    "buyDate": "2025-03-05T00:15:17.5646623+03:00",
+    "ROMType": "Unknown",
+    "ROMSize": 256,
+    "Processor": null,
+    "Cost": 4850
+  }
+]

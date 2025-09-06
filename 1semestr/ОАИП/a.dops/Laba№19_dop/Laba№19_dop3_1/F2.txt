@@ -1,0 +1,2 @@
+Line ending with a
+Ending with a

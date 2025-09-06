@@ -1,0 +1,73 @@
+img{
+    display: block;
+    height: 200px;
+    width: 250px;
+    margin: 20px;
+}
+/* first */
+.firstcopie{
+    animation: first 5s infinite;
+}
+@keyframes first{
+    50%{
+        transform: translate(200px);
+    }
+}
+/* second */
+.secondcopie{
+    animation: second 10s infinite;
+}
+@keyframes second{
+    50%{
+        transform: translate(600px)
+        skew(15deg);
+    }
+
+}
+/* third */
+.thirdcopie{
+    animation: third 5s infinite linear;
+}
+@keyframes third{
+    0%{
+        transform: translate(-500px);
+    }
+    100%{
+        transform: translate(1600px);
+    }
+}
+/* fourth */
+.fourthcopie{
+    animation: fourth 5s infinite;
+}
+@keyframes fourth{
+    50%{
+        transform: translate(0, 50px);
+    }
+}
+/* fifth */
+.fifthcopie{
+    position: relative;
+    margin: 150px;
+    margin-left: auto;
+    margin-right: auto;
+    animation: fifth 5s infinite linear;
+}
+@keyframes fifth{
+    0% { left: 0; top: 0; }
+    25% { left: 200px; top: 0; }
+    50% { left: 200px; top: 200px; }
+    75% { left: 0; top: 200px; }
+    100% { left: 0; top: 0; }
+}
+/* fff */
+.header{
+    text-align: center;
+    animation: header_anim 5s infinite;
+}
+@keyframes header_anim{
+    from{opacity: 0%;}
+    to{
+        opacity: 80%;
+    }
+}

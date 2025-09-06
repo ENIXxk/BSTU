@@ -1,0 +1,5 @@
+﻿  Source.cpp
+D:\labs\ОАИП\a.dops\Laba№14_dop\Laba№14_dop\Source.cpp(11,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№14_dop\Laba№14_dop\Source.cpp(80,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\a.dops\Laba№14_dop\Laba№14_dop\Source.cpp(87,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Laba№14_dop.vcxproj -> D:\labs\ОАИП\a.dops\Laba№14_dop\Laba№14_dop\x64\Debug\Laba№14_dop.exe

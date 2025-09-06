@@ -1,0 +1,15 @@
+﻿<UserControl x:Class="WpfAppL4_5.Controls.ValidatedTextBox"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             Height="Auto" Width="Auto">
+    <StackPanel>
+        <TextBlock Text="{Binding Label, RelativeSource={RelativeSource AncestorType=UserControl}}" 
+                   Margin="0,0,0,5"/>
+        <TextBox
+            Text="{Binding Value, RelativeSource={RelativeSource AncestorType=UserControl}, Mode=TwoWay, UpdateSourceTrigger=PropertyChanged}"
+                 Width="100"/>
+        <TextBox PreviewTextInput="NumberValidationTextBox"
+         Text="{Binding Value, UpdateSourceTrigger=PropertyChanged, Mode=TwoWay}" />
+
+    </StackPanel>
+</UserControl>

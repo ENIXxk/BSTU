@@ -1,0 +1,6 @@
+﻿  Source.cpp
+D:\labs\2semestr\ОАИП\2oaip7\2.Laba№7\Source.cpp(192,36): warning C4477: "sscanf_s": в строке форматирования "%s" требуется аргумент типа "unsigned int", но вариативный аргумент "2" имеет тип "size_t"
+D:\labs\2semestr\ОАИП\2oaip7\2.Laba№7\Source.cpp(192,36): message : этот аргумент используется в качестве размера буфера
+D:\labs\2semestr\ОАИП\2oaip7\2.Laba№7\Source.cpp(192,36): warning C4477: "sscanf_s": в строке форматирования "%s" требуется аргумент типа "unsigned int", но вариативный аргумент "4" имеет тип "size_t"
+D:\labs\2semestr\ОАИП\2oaip7\2.Laba№7\Source.cpp(192,36): message : этот аргумент используется в качестве размера буфера
+  2.Laba№7.vcxproj -> D:\labs\2semestr\ОАИП\2oaip7\2.Laba№7\x64\Debug\2.Laba№7.exe

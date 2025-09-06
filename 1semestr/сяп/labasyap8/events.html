@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #image{
+            width: 50%;
+            height: 50%;
+        }
+        #second_image{
+            width: 25%;
+        }
+        #some_text2{
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <p>Противоположная точка зрения подразумевает, что элементы политического процесса лишь добавляют 
+        фракционных разногласий и превращены в посмешище, хотя само их <span id="word" onmouseover="word_color()" onmouseout="word_color_off()">существование</span> приносит несомненную пользу обществу. 
+        В целом, конечно, повышение <span id="word2" onclick="word_font_size()">уровня</span> гражданского сознания однозначно фиксирует необходимость как самодостаточных, 
+        так и внешне зависимых концептуальных решений. Но постоянный количественный рост и сфера нашей активности в значительной 
+        степени обусловливает важность кластеризации усилий.
+    </p>
+    <img id="image" onclick="difimage()" src="tmb_5547_4452.jpg">
+    <p id="some_text" onclick="text_to_img()">В целом, конечно, внедрение современных методик, а также свежий взгляд на привычные вещи — безусловно открывает 
+        новые горизонты для переосмысления внешнеэкономических политик. Есть над чем задуматься: активно развивающиеся 
+        страны третьего мира, вне зависимости от их уровня, должны быть преданы социально-демократической анафеме.
+    </p>
+    <img id="second_image" src="gettyimages-1494225829-612x612.jpg" onmouseover="dif_width_on()" onmouseout="dif_width_off()">
+    <p id="some_text2" ondblclick="outerline()">Мы вынуждены отталкиваться от того, что сплочённость команды профессионалов обеспечивает широкому кругу (специалистов) участие
+        в формировании поставленных обществом задач. В своём стремлении повысить качество жизни, они забывают, что внедрение современных методик
+        выявляет срочную потребность кластеризации усилий. В своём стремлении улучшить пользовательский опыт мы упускаем, что многие известные
+        личности освещают чрезвычайно интересные особенности картины в целом, однако конкретные выводы, разумеется, объединены в целые кластеры себе подобных.</p>
+</body>
+<script>
+    function word_color(){
+        document.getElementById("word").style.color = "red";
+    }
+    function word_color_off(){
+        document.getElementById("word").style = "none";
+    }
+    //////////////////////////////////////////////////////////
+    function word_font_size(){
+        document.getElementById("word2").style.fontSize = "200%";
+    }
+    //////////////////////////////////////////////////////////
+    function difimage(){
+        document.getElementById("image").src = "different_image.jpg"
+    }
+    //////////////////////////////////////////////////////////
+    function text_to_img(){
+        document.getElementById("some_text").innerHTML = "<img id='image' onclick='difimage()' src='tmb_5547_4452.jpg'>";
+    }
+    //////////////////////////////////////////////////////////
+    function dif_width_on(){
+        document.getElementById("second_image").style.width = "50%";
+    }
+    function dif_width_off(){
+        document.getElementById("second_image").style.width = "25%";
+    }
+    //////////////////////////////////////////////////////////
+    function outerline(){
+        document.getElementById("some_text2").style.border = "1px solid red";
+    }
+</script>
+</html>

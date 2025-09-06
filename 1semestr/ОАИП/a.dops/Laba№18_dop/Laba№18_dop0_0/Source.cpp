@@ -1,0 +1,37 @@
+//var 1
+#include <iostream>
+using namespace std;
+double f(double x) {
+	return x * x + 4 * x - 2;
+}
+double g(double x) {
+	return sin(x) + 0.1;
+}
+double dichotomy(double a, double b, double e, double(*func)(double)) {
+    if (func(a) * func(b) > 0) {
+        cout << "Нет корней на данном интервале\n";
+        return 0;
+    }
+
+    double c = a;
+    while ((b - a) >= e) {
+        c = (a + b) / 2;
+
+        if (func(c) == 0.0)
+            break;
+
+        else if (func(c) * func(a) < 0)
+            b = c;
+        else
+            a = c;
+    }
+    return c;
+}
+void main() {
+    setlocale(LC_ALL, "Rus");
+    double a = -100, b = 100, e = 0.001;
+    double x = dichotomy(a, b, e, f);
+    cout << "Для первого уравнения: " << x << endl;
+    x = dichotomy(a, b, e, g);
+    cout << "Для второго уравнения: " << x << endl;
+}

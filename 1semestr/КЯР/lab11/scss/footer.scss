@@ -1,0 +1,11 @@
+@import 'new.scss';
+
+footer{
+    grid-area: footer;
+    border: $border;
+    @extend flex !optional;
+    @include margapading;
+    h3{
+        text-align: center;
+    }
+}

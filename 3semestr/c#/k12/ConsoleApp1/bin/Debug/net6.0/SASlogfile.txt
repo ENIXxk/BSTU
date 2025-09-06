@@ -1,0 +1,225 @@
+11.12.2024 0:54:46 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 0:54:46 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 0:54:46 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 0:54:46 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 0:54:46 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS
+11.12.2024 0:54:46 - Действие: PrintFilesCount, Детали: Директория: D:\labs\3semestr
+11.12.2024 0:54:46 - Действие: PrintCreationTime, Детали: Директория: D:\labs\3semestr
+11.12.2024 0:54:46 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 0:54:46 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 0:54:46 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 0:54:46 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 0:54:46 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:37:55 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:37:55 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:37:55 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:37:55 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:37:55 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS
+11.12.2024 13:37:55 - Действие: PrintFilesCount, Детали: Директория: D:\labs\3semestr
+11.12.2024 13:37:55 - Действие: PrintCreationTime, Детали: Директория: D:\labs\3semestr
+11.12.2024 13:37:55 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:37:55 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:38:44 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:38:44 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:38:44 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:38:44 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:38:44 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS
+11.12.2024 13:38:44 - Действие: PrintFilesCount, Детали: Директория: D:\labs\3semestr
+11.12.2024 13:38:44 - Действие: PrintCreationTime, Детали: Директория: D:\labs\3semestr
+11.12.2024 13:38:44 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:38:44 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:39:12 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:39:12 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:39:12 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:39:12 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:39:12 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS
+11.12.2024 13:39:12 - Действие: PrintFilesCount, Детали: Директория: D:\labs\3semestr
+11.12.2024 13:39:12 - Действие: PrintCreationTime, Детали: Директория: D:\labs\3semestr
+11.12.2024 13:39:12 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:39:12 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:39:12 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:39:12 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:39:12 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:42:20 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:42:20 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:42:20 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:42:20 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:42:20 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS
+11.12.2024 13:42:20 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:42:20 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:42:20 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:42:20 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:42:46 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:42:46 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:42:46 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:42:46 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:42:46 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS
+11.12.2024 13:42:46 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:42:46 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:42:46 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:42:46 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:42:46 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:42:46 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:42:46 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:44:10 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:44:10 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:44:10 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:44:10 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:44:10 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:44:10 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:44:10 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:44:10 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:44:10 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:44:10 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:44:23 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:44:23 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:44:23 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:44:23 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:44:23 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:44:23 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:44:23 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:44:23 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:44:23 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:44:23 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:44:23 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:44:23 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:44:23 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:47:13 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:47:13 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:47:13 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:47:13 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:47:13 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:47:13 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:47:13 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:47:13 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:47:13 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:47:13 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:47:34 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:47:34 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:47:34 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:47:34 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:47:34 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:47:34 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:47:34 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:47:34 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:47:34 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:47:34 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:47:34 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:47:34 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:47:34 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:48:24 - Действие: ExecuteActions, Детали: User entered file extension: txt
+11.12.2024 13:48:24 - Действие: ExecuteActions, Детали: Copied files with extension: txt to directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:48:24 - Действие: ExecuteActions, Детали: Created archive: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASFiles.zip
+11.12.2024 13:48:24 - Действие: ExecuteActions, Детали: Extracted archive: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASFiles.zip to directory: D:\labs\3semestr\c#\k12\FILES\SASDestination
+11.12.2024 13:51:25 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:51:25 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:51:25 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:51:25 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:51:25 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:51:25 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:51:25 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:51:25 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:51:25 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:51:25 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:51:25 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:51:25 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:51:25 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:52:01 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:52:01 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:52:01 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:52:01 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:52:01 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:52:01 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:52:01 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:52:01 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:52:01 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:52:01 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:52:22 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:52:22 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:52:22 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:52:22 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:52:22 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:52:22 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:52:22 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:52:22 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:52:22 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:52:22 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:52:22 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:52:22 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:52:22 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:52:26 - Действие: ExecuteActions, Детали: User entered file extension: .txt
+11.12.2024 13:52:26 - Действие: ExecuteActions, Детали: Copied files with extension: .txt to directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:53:21 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 13:53:22 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 13:53:22 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 13:53:22 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 13:53:22 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:53:22 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 13:53:22 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 13:53:22 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 13:53:22 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 13:53:22 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:53:22 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 13:53:22 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 13:53:22 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:53:26 - Действие: ExecuteActions, Детали: User entered file extension: .txt
+11.12.2024 13:53:26 - Действие: ExecuteActions, Детали: Copied files with extension: .txt to directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 13:53:26 - Действие: ExecuteActions, Детали: Created archive: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASFiles.zip
+11.12.2024 18:53:44 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 18:53:44 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 18:53:44 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 18:53:44 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 18:53:44 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 18:53:44 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 18:53:44 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 18:53:44 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 18:53:44 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 18:53:44 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 18:53:44 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 18:53:44 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 18:53:44 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 18:53:53 - Действие: ExecuteActions, Детали: User entered file extension: .txt
+11.12.2024 18:53:53 - Действие: ExecuteActions, Детали: Copied files with extension: .txt to directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 18:53:53 - Действие: ExecuteActions, Детали: Created archive: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASFiles.zip
+11.12.2024 19:39:35 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 19:39:35 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 19:39:35 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 19:39:35 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 19:39:35 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 19:39:35 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 19:39:35 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 19:39:35 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 19:39:35 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 19:39:35 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 19:39:36 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 19:39:36 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 19:39:36 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 19:39:40 - Действие: ExecuteActions, Детали: User entered file extension: .txt
+11.12.2024 19:39:40 - Действие: ExecuteActions, Детали: Copied files with extension: .txt to directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 19:40:03 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 19:40:03 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 19:40:03 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 19:40:03 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 19:40:03 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 19:40:03 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 19:40:03 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 19:40:03 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 19:40:03 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 19:40:03 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 19:41:06 - Действие: GetFreeSpace, Детали: Диск: C:
+11.12.2024 19:41:06 - Действие: GetFileSystem, Детали: Диск: C:
+11.12.2024 19:41:06 - Действие: GetAllDrivesInfo, Детали: Диск: C:\
+11.12.2024 19:41:06 - Действие: GetAllDrivesInfo, Детали: Диск: D:\
+11.12.2024 19:41:06 - Действие: PrintFullPath, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 19:41:06 - Действие: PrintFileInfo, Детали: Файл: D:\labs\3semestr\c#\k12\LOGS\Buffer.txt
+11.12.2024 19:41:06 - Действие: PrintFilesCount, Детали: Директория: D:
+11.12.2024 19:41:06 - Действие: PrintCreationTime, Детали: Директория: D:
+11.12.2024 19:41:06 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASInspect
+11.12.2024 19:41:06 - Действие: ExecuteActions, Детали: Saved directory info to file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 19:41:06 - Действие: ExecuteActions, Детали: Copied and renamed file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt to D:\labs\3semestr\c#\k12\FILES\SASdirinfo_copy.txt
+11.12.2024 19:41:06 - Действие: ExecuteActions, Детали: Deleted file: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASdirinfo.txt
+11.12.2024 19:41:06 - Действие: ExecuteActions, Детали: Created directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 19:41:10 - Действие: ExecuteActions, Детали: User entered file extension: .txt
+11.12.2024 19:41:10 - Действие: ExecuteActions, Детали: Copied files with extension: .txt to directory: D:\labs\3semestr\c#\k12\FILES\SASFiles
+11.12.2024 19:41:10 - Действие: ExecuteActions, Детали: Created archive: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASFiles.zip
+11.12.2024 19:41:10 - Действие: ExecuteActions, Детали: Extracted archive: D:\labs\3semestr\c#\k12\FILES\SASInspect\SASFiles.zip to directory: D:\labs\3semestr\c#\k12\FILES\SASDestination

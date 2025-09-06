@@ -1,0 +1,29 @@
+div{
+    display: block;
+    background-color: antiquewhite;
+    width: 300px;
+    height: 300px;
+    position: absolute;
+    margin: auto;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    text-align: justify;
+    color: blueviolet;
+    transition: color 5s linear;
+}
+div:hover{
+    color: aquamarine;
+}
+/* fff */
+.header{
+    text-align: center;
+    animation: header_anim 5s infinite;
+}
+/* @keyframes header_anim{
+    from{opacity: 0%;}
+    to{
+        opacity: 80%;
+    }
+} */

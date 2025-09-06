@@ -1,0 +1,54 @@
+.laba_1{
+    background-color:rgb(249, 233, 210);
+}
+.second_{
+    background-image: url(https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%3Fid%3DOIP.gokQZT-8QFhSTgZRA0vRSAHaGr%26pid%3DApi&f=1&ipt=d158e41824ccab354d591edf2d1f6626ed5a731bc3c2a8e2227dcdfe6504e98e&ipo=images);
+    background-position: right, top;
+    background-repeat: 1;
+}
+h1 {
+    color: red;
+    font-style: oblique;
+}
+h2 {
+    color:blueviolet;
+    font-style: inherit;
+}
+h3{
+    color:rgb(1, 114, 77);
+    font-style: initial;
+}
+span {
+    color:deeppink;
+    font-style:normal;
+}
+.section_1{
+    color:#ADFF2F;
+    font-size: medium;
+    font-style: oblique;
+    letter-spacing: normal;
+}
+.section_2{
+    color:rgb(65, 105, 225);
+    font-style:inherit;
+    font-size: 150%;
+    letter-spacing: 0.3cm;
+    word-spacing: 0.6cm;
+    text-align:justify;
+}
+.section_3{
+    color:salmon;
+    font-size: 20px;
+    font-style:initial;
+    letter-spacing:  0.15cm;
+    word-spacing: 0.3cm;
+    text-align:left;
+}
+.section_4{
+    color:indianred;
+    font-size: 2ex;
+    font-style:normal;
+    letter-spacing: 0.45cm;
+    word-spacing: 0.9cm;
+    text-align:right;
+}   

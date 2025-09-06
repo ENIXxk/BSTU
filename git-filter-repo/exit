@@ -1,0 +1,1177 @@
+[33mcommit c95b75539ac413ab519751afb21d255e739b678a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Jul 25 21:24:54 2025 -0700
+
+    filter-repo: fix --replace-text for python3.14
+    
+    Our handling of globs for --replace-text makes use of fnmatch.translate
+    from the python standard library.  Unfortunately, fnmatch.translate
+    doesn't just give a regex that can match the given glob somewhere, it
+    gives a regex that will only match if the string it is comparing to is
+    exactly that glob.  We need a substring search, though, so we have to
+    use an ugly hack to butcher the returned regex from fnmatch to get it
+    to be what we want.  (It would be nice if python's fnmatch.translate()
+    took options for what was wanted, but it doesn't.)  This is fine, except
+    that...
+    
+    python3.14 added '\z' as a synonym for '\Z' in regexes.  No special
+    reason, they just wanted there to be more than one way to do it.
+    
+    Naturally, fnmatch.translate() uses '\z' instead of '\Z', so our regex
+    hackery in glob_to_regex() wasn't looking for the right stuff to hack
+    off, causing the globs to fail to match text as expected.
+    
+    Add a python >= 3.14 hack to the existing python variation hacks in
+    glob_to_regex() so we can handle this case too.
+    
+    While at it, the --replace-text test in t9394 did replacements on a
+    literal, a glob, and a regex, but it only verified that the glob and
+    regex replacements worked.  Supplement it with a check that the
+    literal replacement worked too.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo                                            | 3 [32m+++[m
+ t/t9394-filter-repo-sanity-checks-and-bigger-repo-setup.sh | 3 [32m+++[m
+ 2 files changed, 6 insertions(+)
+
+[33mcommit 61be0ebdabc78f1f0415f00f4088b2ddce3327ca[m
+Merge: ea1ffe2 6c5acf3
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Jun 9 09:30:13 2025 -0700
+
+    Merge branch 'dm/log-readme-file'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit 6c5acf38c0fca2a76d6e3d7d8b4e2ad57ddb3e4b[m
+Author: Diego Mateos <dimateos@ucm.es>
+Date:   Sat Jun 7 12:12:07 2025 +0200
+
+    filter-repo: log readme file
+    
+    Make the reports README file more discoverable by logging it.  Further,
+    to allow control+click opening of the file inside certain
+    terminals/IDEs, add quotes around the filename.  Add quotes around the
+    directory that is already displayed as well, for the same reason.
+    
+    Signed-off-by: Diego Mateos <dimateos@ucm.es>
+
+ git-filter-repo | 3 [32m++[m[31m-[m
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+[33mcommit ea1ffe2b588405661b448cb2dc3824cf25c705b1[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Jun 6 09:50:00 2025 -0700
+
+    filter-repo: avoid failures with LFS objects and submodules
+    
+    Our attempts to filter LFS objects with --sensitive-data-removal cause
+    us to try to look at the sizes of all blobs and read the contents of
+    those that are small enough.  That's fine, but we automatically assume
+    all the FileChanges in a commit are blobs, when some might be
+    submodules.  Since submodule oids are unlikely to exist in the current
+    repository, that is likely to lead to tracebacks of the form
+    
+        ...
+        File "/path/to/git-filter-repo", line 1115, in _parse_optional_filechange
+          self._lfs_object_tracker.check_file_change_data(value, True)
+        File "/path/to/git-filter-repo", line 3026, in check_file_change_data
+          size = self.file_info.get_size_by_identifier(git_id)
+        File "/path/to/git-filter-repo", line 2956, in get_size_by_identifier
+          (oid, oidtype, size) = line.split()
+      ValueError: not enough values to unpack (expected 3, got 2)
+      fatal: stream ends early
+      fast-import: dumping crash report to .git/fast_import_crash_774517
+    
+    Add some checks to avoid these problems so that we don't query `git
+    cat-file --batch-command` for these oids.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo              |  5 [32m+++[m[31m--[m
+ t/t9393-filter-repo-rerun.sh | 36 [32m++++++++++++++++++++++++++++++++++++[m
+ 2 files changed, 39 insertions(+), 2 deletions(-)
+
+[33mcommit 8bb1131d938927cc32a988f18ba810cd882717c6[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Jun 6 09:45:13 2025 -0700
+
+    examples-from-user-filed-issues.md: clarify multiple corruption handling
+    
+    Some users may be tempted to only replace one out of several corrupt
+    objects and then try to see how filter-repo handles it.  The problem is
+    that having any corrupt object is likely to cause one of fast-export,
+    filter-repo, or fast-import to fail.  Make it clear that all corrupt
+    objects need to be replaced before running filter-repo.  (There are some
+    types of corruption that none of the systems will fail on, and which you
+    can thus replace one at a time, but we don't want users relying on that
+    and then coming back to us and asking why it doesn't work.)
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/examples-from-user-filed-issues.md | 7 [32m++++[m[31m---[m
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+[33mcommit 93e04e283840510eb5f9bf0c662470513bb33d38[m
+Merge: e91e2ae d3d7b3e
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Mar 21 08:45:36 2025 -0700
+
+    Merge branch 'dm/consistent-casing'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit d3d7b3eeb8a4cbd6b487e18f3d37907b40535cd5[m
+Author: Diego Mateos <dimateos@ucm.es>
+Date:   Fri Mar 21 16:10:59 2025 +0100
+
+    filter-repo: consistent warning/error casing
+    
+    Changed a single log that used all-caps
+    
+    Signed-off-by: Diego Mateos <dimateos@ucm.es>
+
+ git-filter-repo | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+[33mcommit e91e2aea0fffea98ea6f0f46180e09879ebae6ca[m
+Merge: 0909a7f b73f950
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Mar 21 07:36:33 2025 -0700
+
+    Merge branch 'mk/fix-typo'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit b73f950c9a44657507855f97b6fd01040ff61449[m
+Author: Martin Krauskopf <martin.krauskopf@gmail.com>
+Date:   Mon Mar 10 11:17:23 2025 +0100
+
+    docs: fix 'run run' typo
+    
+    Signed-off-by: Martin Krauskopf <martin.krauskopf@gmail.com>
+
+ Documentation/git-filter-repo.txt | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+[33mcommit 0909a7f6846d96585c56f33871d8bb2101f2fca0[m
+Merge: 74b9ba0 cfe383f
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Feb 19 23:14:45 2025 -0800
+
+    Merge branch 'gw/add-missing-newline'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit cfe383fe0d0b9ad0d0a26251854984fb33fa85be[m
+Author: Göran Wallgren <goran.wallgren@surgicalscience.com>
+Date:   Wed Feb 19 21:53:14 2025 +0100
+
+    filter-repo: add missing newline in printout
+    
+    This print-out message is missing a terminating line-break.
+    It gets partially overwritten by other text:
+    
+    Warning: Removing recursively: <filename>
+    
+    Example output:
+    
+    Processed 28217 blob sizesely: ".git\filter-repo\analysis"
+    
+    (Notice how the words "sizes" and "recursively" get combined,
+    into "sizesely" on the first line.)
+    
+    Adding the missing newline will correct the output:
+    
+    Warning: Removing recursively: ".git\filter-repo\analysis"
+    Processed 28217 blob sizes
+    
+    Signed-off-by: Göran Wallgren <goran.wallgren@surgicalscience.com>
+
+ git-filter-repo | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+[33mcommit 74b9ba08fdc6b707722b6e1f78f8d3071fee068c[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Feb 18 21:56:11 2025 -0800
+
+    filter-repo: avoid parsing the repository refs repeatedly
+    
+    In commit 25ac098fec58 (filter-repo: limit searches for ref values to
+    actual refs, 2024-10-21), we added code to be more careful to only
+    look for ref values corresponding to actual repository refs, but in
+    doing so, added a bug where we'd repeatedly invoke `git show-ref`
+    and parse the output, once for every updated ref.  This could be
+    quite slow, and was entirely unnecessary.  Part of the code was in
+    place to avoid this, but the key missing setting was overlooked.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 2 [32m++[m
+ 1 file changed, 2 insertions(+)
+
+[33mcommit 963a109c7d3e8f3496c2935ef7f1e26b72f80efc[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Feb 18 08:26:57 2025 -0800
+
+    README.md: git-2.48 has been released now
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ README.md | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+[33mcommit 270fe824970d3aa7323fa93a3742b7dcedb2a8f7[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Jan 29 16:37:26 2025 -0800
+
+    filter-repo: --sensitive-data-removal requires git >= 2.36.0
+    
+    Also, although people using other features can get away with older git
+    versions, we may as well advertise 2.36 as the minimum version; it's
+    nearly three years old.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ README.md       | 3 [32m+[m[31m--[m
+ git-filter-repo | 6 [32m++++++[m
+ 2 files changed, 7 insertions(+), 2 deletions(-)
+
+[33mcommit 458138e0b96264282c7fd2aa28f2d16c02290611[m
+Merge: 7709d31 2403ba3
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Jan 28 10:28:12 2025 -0800
+
+    Merge branch 'th/fix-multiline-config-parsing'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit 2403ba3e877b8390faf23d8fea630a2cf45e3a7f[m
+Author: Toke Høiland-Jørgensen <toke@toke.dk>
+Date:   Sat Dec 14 19:13:06 2024 +0100
+
+    Don't crash on multi-line config values
+    
+    The parsing of the output of `git config --list` fails if any of the
+    config values contain newlines. Fix this by using the --null parameter
+    to `git config`, which is designed for this purpose.
+    
+    Add a simple test that causes the crash pre-patch.
+    
+    Signed-off-by: Toke Høiland-Jørgensen <toke@toke.dk>
+
+ git-filter-repo               |  6 [32m+++[m[31m---[m
+ t/t9390-filter-repo-basics.sh | 11 [32m+++++++++++[m
+ 2 files changed, 14 insertions(+), 3 deletions(-)
+
+[33mcommit 7709d315d2aa4e17d7d01fdc037e25fe42f74e28[m[33m ([m[1;32mtemp[m[33m)[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Dec 12 11:38:35 2024 -0800
+
+    examples-from-user-filed-issues.md: cover corrupt trees too
+    
+    Handling corrupt trees is similar to handling corrupt commits, but the
+    editing is slightly different, so just add an example so that we cover
+    both types of corruption.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/examples-from-user-filed-issues.md | 76 [32m++++++++++++++++++++++[m[31m--[m
+ 1 file changed, 71 insertions(+), 5 deletions(-)
+
+[33mcommit 9732e11b827e5e65ab1fa6c70851e05375d91685[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Dec 5 15:25:55 2024 -0800
+
+    FAQ.md: add an entry for how to specify paths
+    
+    I keep getting surprised by the number of users specifying paths in ways
+    other than how Git specifies paths.  Add a FAQ entry I can point people
+    to when I see it.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/FAQ.md | 37 [32m+++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 37 insertions(+)
+
+[33mcommit 9f70c72f526c103167679aaadedc87b61e47794d[m[33m ([m[1;33mtag: [m[1;33mv2.47.0[m[33m)[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 25 22:29:43 2024 -0800
+
+    README.md: record latest git commits in support of git-filter-repo
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ README.md | 7 [32m+++++++[m
+ 1 file changed, 7 insertions(+)
+
+[33mcommit ea3331a636ac6a61835f2422ca07efa1c2fa3257[m
+Merge: 4dd566d 47d5ded
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Dec 3 18:32:08 2024 -0800
+
+    Merge branch 'ss/workaround-zlib-ng-differences'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit 47d5dedfebca03248c3bf6e3198c073072460d54[m
+Author: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>
+Date:   Sat Nov 30 13:18:36 2024 +0100
+
+    t9394: Mask compressed size for comparison.
+    
+    Instead of trying to expect a static difference of the compressed
+    content between zlib and zlib-ng mask the compressed size and ignore it
+    while comparing.
+    
+    Signed-off-by: Sebastian Andrzej Siewior <sebastian@breakpoint.cc>
+
+ ...ter-repo-sanity-checks-and-bigger-repo-setup.sh | 95 [32m+++++++++++[m[31m-----------[m
+ 1 file changed, 47 insertions(+), 48 deletions(-)
+
+[33mcommit 4dd566d41d4c51b9f2cf6e349b068a8648543aec[m
+Merge: 886633a b2da3ef
+Author: Elijah Newren <newren@gmail.com>
+Date:   Sat Nov 30 02:10:35 2024 -0800
+
+    Merge branch 'dl/pipx'
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit b2da3efe2bcb4025ea7cf1df09fc317f22253495[m
+Author: David Linke <david.linke@catalysis.de>
+Date:   Sat Nov 30 10:14:45 2024 +0100
+
+    INSTALL.md: fix typo
+    
+    Signed-off-by: David Linke <david.linke@catalysis.de>
+
+ INSTALL.md | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+[33mcommit 58b53d31b6a364852c48da96b8e6e8ba09812608[m
+Author: David Linke <david.linke@catalysis.de>
+Date:   Sat Nov 30 11:04:47 2024 +0100
+
+    INSTALL.md: Mention pypi / pipx as install option
+    
+    Signed-off-by: David Linke <david.linke@catalysis.de>
+
+ INSTALL.md | 17 [32m+++++++++++++++++[m
+ 1 file changed, 17 insertions(+)
+
+[33mcommit 886633a138e297802116982699b3659a0b55c8f0[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 28 17:49:37 2024 -0800
+
+    INSTALL.md, README.md: make installation instructions less "sassy"
+    
+    The complaints about the installation instructions will never end and
+    I'll be fielding them until the end of time.  No install process is
+    too trivial for users to misunderstand and replace with ridiculously
+    complex alternative undocumented and completely wrong instructions;
+    unfortunately, venting about this reality causes other users to complain
+    about my venting.  It's a fair point, though, I shouldn't vent in the
+    official documentation.  That belongs somewhere that those users would
+    never look, like commit messages.  Touch up a few related items in the
+    documentation while at it.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ INSTALL.md | 19 [32m+++++++++[m[31m----------[m
+ README.md  |  7 [32m++++[m[31m---[m
+ 2 files changed, 13 insertions(+), 13 deletions(-)
+
+[33mcommit 8e4b76142acea3723b87cc490345ec230d62180b[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Nov 26 10:39:18 2024 -0800
+
+    FAQ.md: new file with frequently answered questions
+    
+    There are several questions I have had to answer several times; collect
+    them into a single document that I can just link to.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/FAQ.md | 311 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ README.md            |   2 [32m+[m
+ 2 files changed, 313 insertions(+)
+
+[33mcommit 44fbc36ddf6e838a99ad08a4a9effbb600f1b6ba[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 25 09:20:56 2024 -0800
+
+    filter-repo: also allow --path-rename arguments before --path arguments
+    
+    The manual says
+      Also, `--path-rename` brings up ordering issues; all path arguments are
+      applied in order
+    which suggests that you can have --path-rename arguments both before and
+    after --path arguments, but having --path-rename arguments before --path
+    arguments was broken.  It did work once upon a time, but was broken by
+      d90d993cc6e0 (Documentation: add guides for people converting from
+                    filter-branch or BFG, 2020-05-16)
+    because it stored the filename in both `pathname` and `full_pathname`,
+    and would have renames affect only `full_pathname`, while filtering
+    would operate only on `pathname`.  The existence of allowing filtering
+    based on basename really does require us to have both variables, but
+    since we have both, ensure that path_rename updates both.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo               |  2 [32m++[m
+ t/t9390-filter-repo-basics.sh | 21 [32m+++++++++++++++++++++[m
+ 2 files changed, 23 insertions(+)
+
+[33mcommit ae7205bc60b9d0945e25e1b49e740b983736ddcd[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Sat Nov 23 13:38:49 2024 -0800
+
+    examples-from-user-filed-issues.md: new collection of example filterings
+    
+    Over time, many users have filed issues, asking how to do various kinds
+    of filterings or wondering why their attempts at filtering did not work.
+    Add a new file which collects answers to many of their questions which
+    may be of interest to others.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/examples-from-user-filed-issues.md | 464 [32m+++++++++++++++++++++++[m
+ README.md                                        |   1 [32m+[m
+ 2 files changed, 465 insertions(+)
+
+[33mcommit a936470ac340bea9c5a3310627af0b26e8a4f222[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Sat Nov 23 21:03:32 2024 -0800
+
+    insert-beginning: add some sanity checking on the passed filename
+    
+    The file should exist, and should not have any '.' or '..' path
+    components.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ contrib/filter-repo-demos/insert-beginning | 4 [32m++++[m
+ 1 file changed, 4 insertions(+)
+
+[33mcommit f8627e7c0f4b42e96fbdda161c061e5f06b51fc5[m
+Merge: 7ea758b d501a73
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Nov 22 15:06:41 2024 -0800
+
+    Merge branch 'en/sensitive-data-removal'
+    
+    Add a new --sensitive-data-removal option to assist users trying to
+    perform sensitive data removals.  In particular, this mode
+      * automatically fetches other refs (in case the user has some outside
+        of the default branches and tags that clone grabs that need to be
+        rewritten as well)
+      * tracks the First Changed Commit(s) (i.e. commits that were modified
+        whose parents were NOT modified), and reports it to the user.  This
+        information can (1) help collaborators check to ensure they have
+        correctly rebased and gc'ed their repository to get rid of the
+        sensitive data (by making sure the First Changed Commit(s) no longer
+        appear in their clone), and (2) help server admins ensure the
+        necessary internal references are removed/updated and a gc has
+        removed the necessary objects.
+      * tracks whether an LFS objects are orphaned by the rewrite.  This
+        information is necessary so users know to delete and/or purge those
+        sensitive-data-contains LFS objects from the LFS server.
+      * provides "NEXT STEPS" at the end of the git-filter-repo rewrite to
+        assist users with the multiple steps they need to perform to
+        complete the sensitive data removal, on top of having already run
+        git-filter-repo.
+    
+    On top of this, an extensive "Sensitive Data Removal" subsection  was
+    also added to the manual (with the "DISCUSSION" section).
+    
+    Finally, a new changed-refs metadata file to make it easier for users to
+    determine which refs were modified in a rewrite.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit d501a732a9e5a0606c38ab51536c702996e2b342[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Nov 22 00:00:46 2024 -0800
+
+    filter-repo: provide a changed-refs metadata file as well
+    
+    For sensitive data removals, quickly determining which refs were changed
+    may be helpful (e.g. to see how many pull-requests/merge-requests/
+    change-reviews/whatever-you-want-to-call-it refs were modified).
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 12 [32m++++++++++++[m
+ git-filter-repo                   |  4 [32m++++[m
+ 2 files changed, 16 insertions(+)
+
+[33mcommit faeb876944817ffd1f7934387652e356344ad557[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 21 23:36:26 2024 -0800
+
+    filter-repo: help users complete sensitive data removal; show next steps
+    
+    Removing sensitive data from a repository includes several steps after
+    using git-filter-repo to rewrite the local history.  Assist users by
+    providing a list of next steps they need to follow, and point them to
+    the manual for more details about all those steps.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 40 [32m++++++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 40 insertions(+)
+
+[33mcommit fd4ffb323d7b769b300b1fb9baa969f6577c287f[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 21 10:26:19 2024 -0800
+
+    git-filter-repo.txt: add details about orphaning of LFS objects
+    
+    Orphaning of LFS objects is an important detail for Sensitive Data
+    Removals to handle; document the relevant bits for users.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 13 [32m+++++++++++++[m
+ 1 file changed, 13 insertions(+)
+
+[33mcommit 2c538cdb44db6c0e2fad7b087f57f8f6421cf13c[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 22:06:31 2024 -0800
+
+    filter-repo: handle LFS orphan tracking with partial history rewrites
+    
+    When we do a partial history rewrite, it is more challenging to figure
+    out which LFS objects used to be tracked in history or which LFS objects
+    are now tracked in history after the rewrite, because we are not
+    processing the full history.  In such cases, walk the full history
+    separately at the beginning and end of the run to get the full LFS
+    object usage information.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo              | 45 [32m+++++++++++++++++++++++++++++++++++++++++[m[31m---[m
+ t/t9393-filter-repo-rerun.sh |  4 [32m++[m[31m--[m
+ 2 files changed, 44 insertions(+), 5 deletions(-)
+
+[33mcommit eb748087e32a1bd7046d98ba3a142055fb996d33[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 22:03:13 2024 -0800
+
+    filter-repo: for multi-run invocations, update LFS tracking information
+    
+    Much like commit-map, ref-map, and first-changed-commits need to be
+    updated for second and later invocations (instead of completely thrown
+    out and rewritten), do the same with LFS object tracking information.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo              | 33 [32m+++++++++++++++++++++++++++[m[31m------[m
+ t/t9393-filter-repo-rerun.sh |  4 [32m++[m[31m--[m
+ 2 files changed, 29 insertions(+), 8 deletions(-)
+
+[33mcommit 0e245e2c77d5da2477ebbe785cdcaafa36650c89[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 21:56:35 2024 -0800
+
+    filter-repo: report on and record LFS objects we find
+    
+    After finding and tracking LFS objects orphaned by the rewrite as done
+    in the last few commits, report on and record these objects as well.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 15 [32m+++++++++++++++[m
+ git-filter-repo                   | 22 [32m++++++++++++++++++++++[m
+ t/t9393-filter-repo-rerun.sh      | 10 [32m+++++[m[31m-----[m
+ 3 files changed, 42 insertions(+), 5 deletions(-)
+
+[33mcommit 952e0171134b544a2e7a854237f9b724514b90b4[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 21:27:06 2024 -0800
+
+    filter-repo: add necessary blob and commit investigation of LFS objects
+    
+    Add the necessary callpoints when processing blobs and commits for us to
+    determine the LFS objects used by the repository both before and after
+    the rewrite.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 10 [32m++++++++++[m
+ 1 file changed, 10 insertions(+)
+
+[33mcommit e7ef72c5b4383f7d1fc539693721da84d031463a[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 21:24:24 2024 -0800
+
+    filter-repo: set up data structures to track LFS objects
+    
+    Create some setup logic to use our new LFSObjectTracker class and set it
+    up as needed.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 31 [32m++++++++++++++++++++++++++++++[m[31m-[m
+ 1 file changed, 30 insertions(+), 1 deletion(-)
+
+[33mcommit ce70ef597e60139b96e16bb3b52b2807f04533f2[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 20:58:29 2024 -0800
+
+    filter-repo: add LFSObjectTracker class
+    
+    Add a class which will help us track LFS objects found within the
+    repository we are rewriting.  Subsequent commits will hook it up.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 60 [32m+++++++++++++++++++++++++++++++++++++++++++++++++++++++++[m
+ 1 file changed, 60 insertions(+)
+
+[33mcommit 99c766242835dd9cc9809edb05783411ad3c92da[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 19:52:13 2024 -0800
+
+    filter-repo: send blobs through RepoFilter._insert_into_stream()
+    
+    We send commits through RepoFilter._insert_into_stream(), and objects
+    added by the user will go through this function as well.  If we want
+    to be able to intercept all objects in one place (e.g. to see what LFS
+    objects are still referenced by the new history), it will be easier if
+    we ensure blobs also go through this function.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 2 [32m++[m
+ 1 file changed, 2 insertions(+)
+
+[33mcommit d18cae56583e682b7831cbfe1d87dc605fb5166c[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Nov 4 18:09:49 2024 -0800
+
+    t9393: add testcases for tracking orphaning of lfs objects
+    
+    For sensitive data removal operations, we want to know if the sensitive
+    data was found in LFS objects and those objects were orphaned by the
+    rewrite, so that we can inform the user that those LFS objects also need
+    to be deleted/purged.  Add a bunch of tests for this functionality.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ t/t9393-filter-repo-rerun.sh | 188 [32m+++++++++++++++++++++++++++++++++++++++++++[m
+ t/t9393/lfs                  | 145 [32m+++++++++++++++++++++++++++++++++[m
+ 2 files changed, 333 insertions(+)
+
+[33mcommit 106d7ad3df622bd519aa0328ac4f763c47839e3a[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Nov 20 15:13:25 2024 -0800
+
+    filter-repo: handle locally modified refs vs. automatic fetch of --sdr
+    
+    As noted in the previous commit, running with the
+    --sensitive-data-removal flag and with locally modified refs puts users
+    in a pick-your-poison position.  While we provided the --no-fetch option
+    to allow them to choose, they might not know they need to choose.
+    Granted, we can't tell in all cases either, but in the common cases
+    where they have an origin remote and their local branch does not match
+    the origin remote, we can deduce that they have a locally modified
+    branch and then warn the user and have them choose.  This won't work if
+    their locally modified ref is not a branch or if they are not tracking
+    origin, but it will get the vast majority of cases.  And our
+    documentation will continue to put the responsibility on the user for
+    whether to run --no-fetch or not; this check is just a convenience.
+    
+    Users who work on fresh clones, as we strongly suggest, don't have to
+    worry about any of this; things just work.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo              | 21 [32m++++++++++++++++++++[m[31m-[m
+ t/t9393-filter-repo-rerun.sh | 22 [32m++++++++++++++++++++++[m
+ 2 files changed, 42 insertions(+), 1 deletion(-)
+
+[33mcommit 8102348811dcbc5ac3491d739c8c5292edd3d268[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 21 09:57:27 2024 -0800
+
+    filter-repo: allow users to override automatic fetch forcing in --sdr
+    
+    For sensitive data removals, it is important to make sure that all refs
+    are cleaned up, and so we attempt do a mirror-like fetch.  However, a
+    mirror-like fetch runs the risk of discarding local changes, and for
+    those folks who insist on doing their cleanup in an active repository
+    rather than a fresh clone, that might be detrimental.  Granted, not
+    fetching additional refs is also detrimental, but allow users to pick
+    their poison.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 14 [32m++++++++++++++[m
+ git-filter-repo                   | 11 [32m+++++++++++[m
+ 2 files changed, 25 insertions(+)
+
+[33mcommit 7bb8875af1c6a13f163a48c0fa0d6e99f9ef91cd[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 21 10:23:27 2024 -0800
+
+    git-filter-repo.txt: add Sensitive Data Removal subsection
+    
+    The DISCUSSION section had lots of details about how to coordinate with
+    other users when doing a history rewrite.  However, the details were all
+    in the form of discouraging users from pushing back over a central repo
+    and instead pushing to a new repo.  For sensitive data removals, just
+    creating a new repo isn't an option since that leaves the old repo with
+    the sensitive data exposed.  Add a new section specifically talking
+    about this involved usecase, and modify the DISCUSSION section to
+    accomodate the new subsection.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 357 [32m+++++++++++++++++++++++++++++[m[31m---------[m
+ 1 file changed, 277 insertions(+), 80 deletions(-)
+
+[33mcommit 1132d6a2b7668a6d3535086484d6421f18a66826[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Nov 5 10:10:22 2024 -0800
+
+    filter-repo: add special handling of origin for sensitive data removal
+    
+    When we are doing a sensitive data removal, we:
+    
+      - keep the origin remote, so that the rewritten history can be force
+        pushed over existing history, in order to remove access to the
+        sensitive history
+    
+      - fetch all refs before doing the rewrite, since `git clone` by
+        default only grabs branches and tags and we need to ensure that any
+        ref that references the sensitive data is rewritten appropriately
+    
+    Two special things to note:
+    
+      - Since normal callbacks would handle refs/notes/ incorrectly (because
+        they really should be a different type of object as far as
+        fast-export/fast-import are concerned, but are implemented via
+        commit-message-material being put into blobs, and name their files
+        according to hashes of other commits), modify _parse_commit to just
+        avoid normal callbacks on refs/notes/* refs and just keep them
+        as-is.
+    
+      - Fetching all refs with pruning would also clear refs/stash, which is
+        slightly problematic.  Since the stash is read as part of
+        _setup_input() (in part to make sure that helpers that use
+        git-filter-repo as a library are also covered) but _setup_input() comes
+        after _migrate_origin_to_heads(), we need to add an extra place where we
+        read the stash and make the stash reading a no-op if the function has
+        been called before.
+    
+    Add a testcase to cover all these moving parts as well.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt |  2 [32m++[m
+ git-filter-repo                   | 74 [32m++++++++++++++++++++++++++++[m[31m-----------[m
+ t/t9393-filter-repo-rerun.sh      | 40 [32m+++++++++++++++++++++[m
+ 3 files changed, 96 insertions(+), 20 deletions(-)
+
+[33mcommit d2b99b761e3e71c1da4b9d2f436c65a444dab463[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Sep 6 17:09:11 2024 -0700
+
+    filter-repo: add --sensitive-data-removal flag
+    
+    Add a flag users can use to specify that their rewrite is focused on
+    removing some kind of sensitive data (secrets, personally identifiable
+    information, code or data from your customers, etc.) from their
+    repository.  This differs from normal rewrites because
+      - Users can't just have new history live in a new repo while old
+        history lives in the original repo; the sensitive data in the
+        original repository needs to be expunged
+      - Users likely need additional help to ensure they have expunged
+        the sensitive data, not just locally, but from other copies either
+        that they cloned from or that others clone from.
+    
+    Along those lines, notify the user of the first changed commit(s) in the
+    rewrite, so they know which commit to check for and expunge and
+    potentially band from other remote copies of the repository.
+    
+    Also, a note about re-runs: we do not want users to need to specify
+    --sensitive-data-removal on each git-filter-repo invocation when doing a
+    rewrite via multiple invocations.  Specifying the flag on the first
+    invocation should be sufficient.  However, we do insist that the first
+    invocation of git-filter-repo use that flag, in order to be able to
+    properly track information that might otherwise be lost by the rewrite
+    (this will become important later when we add tracking of LFS objects to
+    determine if any have become orphaned).
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt                  | 13 [32m+++++++[m
+ git-filter-repo                                    | 42 [32m++++++++++++++++++++++[m
+ t/t9393-filter-repo-rerun.sh                       | 29 [32m+++++++++++++++[m
+ ...ter-repo-sanity-checks-and-bigger-repo-setup.sh | 11 [32m+++++[m[31m-[m
+ 4 files changed, 94 insertions(+), 1 deletion(-)
+
+[33mcommit 2663dcda520ce526a149e6f416bcf3a444584caf[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 21 11:10:55 2024 -0800
+
+    git-filter-repo.txt: tweak the quoting
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 2 [32m+[m[31m-[m
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+[33mcommit 7ea758b4b85518c19f9b33464ea4c52d5b5bfac7[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Oct 23 13:15:20 2024 -0700
+
+    filter-repo: add a --file-info-callback
+    
+    This callback answers a common request users have to be able to operate
+    on both file names and content, and throws in the mode while at it.
+    It also makes our lint-history contrib example re-implementable as a
+    few lines of shell script, but we'll leave it around anyway.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/converting-from-filter-branch.md     |  50 [32m+++++[m[31m--[m
+ Documentation/git-filter-repo.txt                  | 118 [32m+++++++++++++++[m[31m-[m
+ git-filter-repo                                    | 154 [32m+++++++++++++++++++[m[31m--[m
+ t/t9392-filter-repo-python-callback.sh             | 144 [32m+++++++++++++++++++[m
+ ...ter-repo-sanity-checks-and-bigger-repo-setup.sh |   9 [32m++[m
+ 5 files changed, 445 insertions(+), 30 deletions(-)
+
+[33mcommit 4421a3608914fa6fb6421e671ae18c36a62a39b1[m
+Merge: 81a7497 dc6315f
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Nov 20 16:03:14 2024 -0800
+
+    Merge branch 'en/misc-fixes'
+    
+    Several small miscellaneous fixes, mostly internal in nature.  A couple
+    corrections in the docs about the ref-map file and some fixes to stash
+    rewriting special cases are included as well, though.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit dc6315fd4c182bd667abe2b9c9da8cf64b061211[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Nov 7 11:37:44 2024 -0800
+
+    filter-repo: more thorough stash rewriting
+    
+    In commit 9f71217faa34 (filter-repo: rewrite the stash too, 2024-07-31),
+    support was added for automatically rewriting stash entries.  However,
+    it assumed that each stash entry would have a rewritten commit.
+    
+    It is possible that our filtering, when picking a subset of history to
+    keep, picks a small enough subset that not only all parents of the stash
+    commit get pruned, but the stash entry itself does as well.  In such a
+    case, the code was previously noting the inability to find a rename and
+    just using the hash as-is...which in the case of sensitive data removal
+    has the unfortunate effect of holding on to that sensitive data and
+    preventing it from being removed with the GC.
+    
+    Further, when revisions from the stash were entirely removed,
+    fast-import would print some concerning-looking error messages.
+    
+    Restructure how we do the stash rewriting and ensure we can handle cases
+    when one of the stash entries needs to be entirely dropped.  Modify the
+    information passed along to both fast-import and update-refs to avoid
+    trying to do funny things to revisions-used-as-refs that fast-export
+    prints.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo               | 40 [32m+++++++++++++++++++++++[m[31m-----------------[m
+ t/t9390-filter-repo-basics.sh | 37 [32m+++++++++++++++++++++++++++++++++++++[m
+ 2 files changed, 60 insertions(+), 17 deletions(-)
+
+[33mcommit 2008ba5ff6c91e200d9719c5f8d71efab46235b6[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Nov 6 08:48:49 2024 -0800
+
+    docs: correct a couple items in explanation of ref-map file
+    
+    Commit faf87329613c (filter-repo: output commit-map and ref-map in
+    predictable orders, 2024-10-03) changed the order of the ref-map file to
+    sort by refname, but the documentation still claimed that the file is in
+    no particular order.  Correct the oversight.
+    
+    The documentation of ref-map also implied that ref-map only contained
+    references that were changed by the rewrite, when it actually includes
+    all references seen by fast-export/fast-import.  Add a clarification.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt | 4 [32m++[m[31m--[m
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+[33mcommit dbced98cd87504db7f13f9bd493a19732ac0f5a4[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Sat Oct 26 08:42:32 2024 -0700
+
+    filter-repo: avoid parsing already_ran file multiple times
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 21 [32m+++++++++++[m[31m----------[m
+ 1 file changed, 11 insertions(+), 10 deletions(-)
+
+[33mcommit 75400f29bc02c33c8f7123526c74e01b36120a6e[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Nov 20 15:10:00 2024 -0800
+
+    t9394: prefer 'python3' to 'python'
+    
+    Some systems ship with a python3 but no python.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ t/t9394-filter-repo-sanity-checks-and-bigger-repo-setup.sh | 4 [32m++[m[31m--[m
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+[33mcommit b5eb27b4c14cf1ae3d376a622b9fdbc8bbe94de8[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Wed Oct 23 13:15:04 2024 -0700
+
+    t: restructure tests a bit
+    
+    Several refactorings:
+      * t9392 is supposed to have all the --*-callback tests, but t9390 had
+        a few.  Move them to t9392.
+      * Ensure all t939x tests have 'filter-repo' in their name, so that if
+        Git ever chooses to include git-filter-repo, that it is clear what
+        all the tests are related to
+      * t9390 was getting kind of long; split about a third of them out,
+        though a third that run longer and take more time than what remains
+        in t9390.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ t/t9390-filter-repo-basics.sh                      | 840 [32m++++++++++++++++++++[m
+ ...ack.sh => t9392-filter-repo-python-callback.sh} |  34 [32m+[m
+ t/{t9393-rerun.sh => t9393-filter-repo-rerun.sh}   |   0
+ ...er-repo-sanity-checks-and-bigger-repo-setup.sh} | 866 [32m+[m[31m--------------------[m
+ t/{t9390 => t9394}/date-order                      |   0
+ 5 files changed, 875 insertions(+), 865 deletions(-)
+
+[33mcommit 989285d1d16a5321babba6aba5586511bcae4e1b[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Oct 22 17:05:18 2024 -0700
+
+    filter-repo: determine files modified by callbacks *after* callbacks
+    
+    The code to determine which files had been modified by the callbacks was
+    running before the commit_callback.  While that callback isn't invoked
+    often, it still is a user-defined callback and thus should come before
+    the code which determines which files the user-defined callbacks had
+    modified.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 8 [32m++++[m[31m----[m
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+[33mcommit a19d2e447f03b31bdec0752ba2412aa722010c8d[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Tue Oct 22 17:03:00 2024 -0700
+
+    filter-repo: avoid shadowing built-in names
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 18 [32m+++++++++[m[31m---------[m
+ 1 file changed, 9 insertions(+), 9 deletions(-)
+
+[33mcommit 81a749724bcefb203182ab6f631a4d2976f542bd[m
+Merge: 3dfdc75 25ac098
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 18 23:07:21 2024 -0700
+
+    Merge branch 'en/fix-evil-degenerate-merge-pruning'
+    
+    Years ago, the find FreeBSD folks filed an important bug about
+    git-filter-repo with a clear way to reproduce (even if in a large
+    repository).  Sadly, I repeatedly got stumped each time I looked into
+    it.  Turns out it was a royal mess to work through, even if the fixes
+    aren't all that large.  Weeks and weeks.  My apologies to the FreeBSD
+    folks who were always very helpful reporters and who didn't get this
+    proper bugfix for years.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit 3dfdc755116be0104d203f5c4456a1f1bd01bbb9[m
+Merge: 2353bc0 12c59de
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 18 23:05:46 2024 -0700
+
+    Merge branch 'en/track-first-changed-commits'
+    
+    Much like commit-map and ref-map, and a first-changed-commits file to
+    track all the first changed commits.  This refers to the commits that
+    got rewritten and which had no parents that were also rewritten.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit 25ac098fec586c55b7c4c0c1671a45b0dc33a707[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Mon Oct 21 09:25:24 2024 -0700
+
+    filter-repo: limit searches for ref values to actual refs
+    
+    The FreeBSD repository has refs that look like ref expressions.  For
+    example:
+    
+       refs/tags/vendor/openzfs/2.0-rc3-gfc5966
+    
+    This is a tag.  However, if you rewrite the FreeBSD history to only
+    include the libexec/ftpd directory, then this tag pre-dated any file
+    within that directory and thus should be deleted.  Once that tag is
+    deleted, trying to pass it to `git cat-file --batch-check` will result
+    in the value of refs/tags/vendor/openzfs/2.0-rc3-gfc5966 being printed
+    as the value of some blob.
+    
+        refs/tags/vendor/openzfs/2.0-rc3-gfc5966
+    
+    but notices the `-gfc5966` extension and goes looking for any object
+    whose name begins with `fc5966`.  Since it turns out there is one object
+    that starts with that name and there is only one, and it happens to be a
+    blob, `git cat-file` will say, oh, you must have been asking for blob
+    
+        fc5966c9c467e0a7d460498b7581e845d33d89d7
+    
+    This matters to code that runs after the new history has been writtten
+    and refs have been updated, but before the old history has been pruned.
+    Since we are specifically just wanting to know the values of refs,
+    use show-refs instead.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 34 [32m++++++++++[m[31m------------------------[m
+ 1 file changed, 10 insertions(+), 24 deletions(-)
+
+[33mcommit 2353bc0c039c11b5a644b56f2ea7d287c56394be[m
+Merge: 0c5b047 1c6b580
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 18 23:04:11 2024 -0700
+
+    Merge branch 'en/update-commit-map-and-ref-map'
+    
+    Instead of overwriting the $GIT_DIR/filter-repo/{commit,ref}-map files
+    after every run, if someone does filtering in multiple invocations of
+    git-filter-repo then it is more useful to update these files instead of
+    overwrite.  Add new datastructures and modify the flow to enable and do
+    this.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+[33mcommit 12c59deefcda4693a43074a8bafd9502287c38cb[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 4 12:38:58 2024 -0700
+
+    filter-repo: add tracking and recording of first changed commit(s)
+    
+    Compute the set of first changed commits in a rewrite, that is, those
+    commits that were rewritten which had no parents that were rewritten.
+    There will typically be just one of these in a rewrite, making it a
+    good candidate for a "ban commit" hook to prevent the old history from
+    being repushed to a repository.  Store these in
+    $GIT_DIR/filter-repo/first-changed-commits.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt |  37 [32m+++++++++++++[m[31m-[m
+ git-filter-repo                   | 102 [32m+++++++++++++++++++++++++++++++++++++[m[31m-[m
+ t/t9390-filter-repo.sh            |   1 [32m+[m
+ t/t9393-rerun.sh                  |  93 [32m+++++++++++++++++++++++++++++++++[m[31m-[m
+ 4 files changed, 228 insertions(+), 5 deletions(-)
+
+[33mcommit 2aedc194aaab8a074330b0e34030a01b44a4e379[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 18 15:01:56 2024 -0700
+
+    filter-repo: fix corner case involving bad pruning of evil degenerate merge
+    
+    When a former merge commit either has its entire first parent history
+    removed, or a former merge commit has enough of its first parent history
+    removed that its new first parent is an ancestory of its second parent,
+    we consider whether the merge itself should be pruned.
+    
+    The basic logic is a merge can be removed in either of these cases if
+    the merge introduces no file changes relative to its remaining parent.
+    However, our logic for determining if the merge introduced no file
+    changes relative to its remaining parent was faulty in the case of some
+    merges that had changes beyond what a simple merge would imply (i.e.
+    merges that had semantic conflict fixes or "evil" changes snuck in).
+    To properly address those, we need to instead work with the list of
+    changes relative to the new proposed parent.  Add code to handle this,
+    and mark the relevant testcase as passing.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo        | 63 [32m++++++++++++++++++++++++++++++++++++[m[31m--------------[m
+ t/t9390-filter-repo.sh |  2 [32m+[m[31m-[m
+ 2 files changed, 47 insertions(+), 18 deletions(-)
+
+[33mcommit 1c6b5802909d38837d84e1f404ccf0580f145b44[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Thu Oct 3 13:52:13 2024 -0700
+
+    filter-repo: update ref-map metadata file instead of overwriting
+    
+    Similar to commit 7e3d0575f5b2 (filter-repo: update commit-map metadata
+    file instead of overwriting, 2024-10-03), when filter-repo is run again
+    on a repository where it had been run previously, instead of overwriting
+    the ref-map file, update it.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ Documentation/git-filter-repo.txt |   6 [32m+[m[31m--[m
+ git-filter-repo                   |  55 [32m+++++++++++++++++[m[31m----[m
+ t/t9393-rerun.sh                  | 101 [32m+++++++++++++++++++++++++++++++++++[m[31m---[m
+ 3 files changed, 143 insertions(+), 19 deletions(-)
+
+[33mcommit d3775df2317d15fb2fc090c878287241d9de18c8[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 4 12:25:05 2024 -0700
+
+    filter-repo: add a new get_parent_hashes() convenience function
+    
+    We want to add the ability to show the first changed commit(s) in a
+    rewrite, i.e. those commits that were rewritten but which did not have
+    any parents that were rewritten.  And we want to be able to update these
+    on subsequent runs of filter-repo when users rewrite their repository in
+    multiple steps.
+    
+    To facilitate this, add a get_parent_hashes() function to the
+    AncestryGraph class.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 27 [32m+++++++++++++++++++++++++[m[31m--[m
+ 1 file changed, 25 insertions(+), 2 deletions(-)
+
+[33mcommit ddf4f188f52361082cd810658ae19a8d00878640[m
+Author: Elijah Newren <newren@gmail.com>
+Date:   Fri Oct 11 16:04:46 2024 -0700
+
+    filter-repo: add explanatory note for complicated condition
+    
+    When the first parent has been pruned away, or this is a merge commit
+    that is up for pruning if it has no relevant file changes, then we need
+    to know what the file_changes are relative to the new first parent
+    rather than the old one (especially if the original merge was an "evil"
+    merge).  The conditions that are relevant can get more than a little
+    confusing so add a very detailed comment trying to explain the
+    conditions.  A later commit will actually address these conditions and
+    make the fixes.
+    
+    Signed-off-by: Elijah Newren <newren@gmail.com>
+
+ git-filter-repo | 26 [32m+++++++++++++++++++++++++[m[31m-[m
+ 1 file changed, 25 insertions(+), 1 deletion(-)

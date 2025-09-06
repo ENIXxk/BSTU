@@ -1,0 +1,14 @@
+D:\labs\3semestr\c#\k1\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.exe
+D:\labs\3semestr\c#\k1\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.deps.json
+D:\labs\3semestr\c#\k1\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.runtimeconfig.json
+D:\labs\3semestr\c#\k1\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.dll
+D:\labs\3semestr\c#\k1\ConsoleApp4\bin\Debug\net6.0\ConsoleApp4.pdb
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.AssemblyInfoInputs.cache
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.AssemblyInfo.cs
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.csproj.CoreCompileInputs.cache
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.dll
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\refint\ConsoleApp4.dll
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.pdb
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ConsoleApp4.genruntimeconfig.cache
+D:\labs\3semestr\c#\k1\ConsoleApp4\obj\Debug\net6.0\ref\ConsoleApp4.dll

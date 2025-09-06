@@ -1,0 +1,96 @@
+figure img{
+    height: 500px;
+    width: 550px;
+    border: 3px solid black;
+}
+figure img {
+    position: absolute;
+    margin: auto;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    animation: anim_of_imgs 5s linear infinite;
+}
+.firstimg{
+    animation: first 5s infinite linear;
+    opacity: 0%;
+}
+.secondimg{
+    animation: second 5s infinite linear;
+    opacity: 0%;
+}
+.thirdimg{
+    animation: third 5s infinite linear;
+    opacity: 0%;
+}
+.fourthimg{
+    animation: fourth 5s infinite linear;
+    opacity: 0%;
+}
+.fifthimg{
+    animation: fifth 5s infinite linear;
+    opacity: 0%;
+}
+@keyframes first{
+    from{}
+    0%{opacity: 100%;}
+    20%{opacity: 0%;}
+    40%{opacity: 0%;}
+    60%{opacity: 0%;}
+    80%{opacity: 0%;}
+    100%{
+        opacity: 100%;
+    }
+
+}
+@keyframes second{
+    from{}
+    20%{
+        opacity: 100%;
+    }
+    40%{opacity: 0%;}
+    to{opacity: 0%;}
+}
+@keyframes third{
+    from{}
+    20%{opacity: 0%;}
+    40%{
+        opacity: 100%;
+    }
+    60%{opacity: 0%;}
+    to{opacity: 0%;}
+}
+@keyframes fourth{
+    from{}
+    20%{opacity: 0%;}
+    40%{opacity: 0%;}
+    60%{
+        opacity: 100%;
+    }
+    80%{opacity: 0%;}
+    to{opacity: 0%;}
+}
+@keyframes fifth{
+    from{}
+    20%{opacity: 0%;}
+    40%{opacity: 0%;}
+    60%{opacity: 0%;}
+    80%{
+        opacity: 100%;
+    }
+    100%{
+        opacity: 0%;
+    }
+}
+/* fff */
+.header{
+    text-align: center;
+    animation: header_anim 5s infinite;
+}
+/* @keyframes header_anim{
+    from{opacity: 0%;}
+    to{
+        opacity: 80%;
+    }
+} */

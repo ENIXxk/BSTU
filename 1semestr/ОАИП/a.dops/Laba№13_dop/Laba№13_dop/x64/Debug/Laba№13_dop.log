@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\labs\ОАИП\a.dops\Laba№13_dop\Laba№13_dop\Source.cpp(69,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+  Laba№13_dop.vcxproj -> D:\labs\ОАИП\a.dops\Laba№13_dop\Laba№13_dop\x64\Debug\Laba№13_dop.exe

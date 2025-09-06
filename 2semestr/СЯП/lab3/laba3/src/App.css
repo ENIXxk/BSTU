@@ -1,0 +1,87 @@
+body {
+  background-color: #43523d;
+}
+
+.game-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 95%;
+  background-color: #c7f0d8;
+  border-radius: 10%;
+  
+}
+.forGB.game-board {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  border: 3px solid red;
+  overflow: hidden;
+}
+.forGB {
+  position: relative; /* Для абсолютного позиционирования внутри */
+  width: 100%; /* Примерный размер, может быть любым */
+  height: 100%; /* Примерный размер, может быть любым */
+  margin-left: 10vh;
+  margin-right: 10vh;
+  margin-top: 10px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  /* Занимает всю высоту окна просмотра */
+}
+
+.controls button {
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  background: #74a050;
+  box-shadow: 0 5px 0 #3a7842;
+  /* Добавляем небольшой отступ между кнопками */
+}
+
+.controls button:hover {
+  background: #3a7842;
+  box-shadow: none;
+  position: relative;
+  top: 5px;
+}
+
+.centered-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 3vh;
+  padding-bottom: 3vh;
+}
+
+#over-button {
+  font-size: 5vh;
+  width: auto;
+  height: 14vh;
+  border-radius: 5vh;
+  color: white;
+  transition: .2s linear;
+  background: #48b24d;
+  margin-left: 10vh;
+  margin-right: 10vh;
+}
+
+#over-button:hover {
+  box-shadow: 0px -8px 0 #2b7716 inset;
+}
+
+.text {
+  text-align: center;
+}
+

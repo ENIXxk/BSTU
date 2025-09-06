@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФИГУРКИ</title>
+    <style>
+    #justSq {
+        stroke-width: 0;
+        stroke: black;
+        animation: outline 2s forwards infinite;
+    }
+
+    @keyframes outline {
+        to {
+            stroke-width: 5;
+        }
+    }
+    #justTr{
+        stroke-width: 5;
+        stroke:blueviolet;
+        animation: outlinetr 2s forwards;
+    }
+    #justTr:hover{
+        stroke: red;
+    }
+    
+    </style>
+</head>
+<body>
+    <svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="2000px" height="2000px">
+        <defs>
+            <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="0%">
+                <stop offset="0%" style="stop-color: green;" />
+                <stop offset="100%" style="stop-color: orange;" />
+            </linearGradient>
+        </defs>
+        <circle cx="100" cy="100" r="89" fill="blue"></circle>
+        <rect id="justSq" x="200" y="11" width="356" height="178" fill="red"></rect>
+
+        <ellipse id="justEll" cx="756" cy="100" rx="178" ry="89" fill="green"></ellipse>
+        <script>
+            var ellipse = document.getElementById("justEll");
+            function changeFill() {
+              var randomColor = getRandomColor();
+              ellipse.setAttribute("fill", randomColor);
+            }
+            function getRandomColor() {
+                var letters = "0123456789ABCDEF";
+                var color = "#";
+                for (var i = 0; i < 6; i++) {
+                    color += letters[Math.floor(Math.random() * 16)];
+                }
+                return color;
+            }
+    
+            ellipse.addEventListener("click", changeFill);
+        </script>
+
+        <polygon id="justTr" points="1023,11 934,189 1112,189 " fill="url(#gradient)"></polygon>
+        <path d="M0,300 600,300 420,400 1020,400" fill="transparent" stroke="black" stroke-width="4"></path>
+    </svg>
+</body>
+</html>

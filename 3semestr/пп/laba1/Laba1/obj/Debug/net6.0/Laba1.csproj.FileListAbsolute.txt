@@ -1,0 +1,14 @@
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.AssemblyInfoInputs.cache
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.AssemblyInfo.cs
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.csproj.CoreCompileInputs.cache
+D:\labs\3semestr\пп\laba1\Laba1\bin\Debug\net6.0\Laba1.exe
+D:\labs\3semestr\пп\laba1\Laba1\bin\Debug\net6.0\Laba1.deps.json
+D:\labs\3semestr\пп\laba1\Laba1\bin\Debug\net6.0\Laba1.runtimeconfig.json
+D:\labs\3semestr\пп\laba1\Laba1\bin\Debug\net6.0\Laba1.dll
+D:\labs\3semestr\пп\laba1\Laba1\bin\Debug\net6.0\Laba1.pdb
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.dll
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\refint\Laba1.dll
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.pdb
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\Laba1.genruntimeconfig.cache
+D:\labs\3semestr\пп\laba1\Laba1\obj\Debug\net6.0\ref\Laba1.dll

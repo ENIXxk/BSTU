@@ -1,0 +1,47 @@
+ALTER TABLESPACE SAS_QDATA ONLINE;
+create table SAS_T1(
+Id number primary key,
+SString varchar(20)) tablespace SAS_QDATA;
+insert into SAS_T1 values (1, 'Строка 1');
+insert into SAS_T1 values (2, 'Строка 2');
+insert into SAS_T1 values (3, 'Строка 3');
+--drop table SAS_T1;
+--SELECT TABLE_NAME, TABLESPACE_NAME 
+--FROM USER_TABLES 
+--WHERE TABLE_NAME = 'SAS_T1';
+--task6
+drop table SAS_T1;
+--task7
+select object_name, original_name, type from user_recyclebin;
+--task8
+flashback table SAS_T1 to before drop;
+--task9
+begin for i in 1..10000 loop
+insert into SAS_T1 values(i+3, 'StringLoop');
+end loop;
+end;
+----
+select count(*) from SAS_T1;
+--task12
+SELECT 
+    ROWID, 
+    SUBSTR(ROWID, 1, 6) AS "Object ID",
+    SUBSTR(ROWID, 8, 3) AS "File ID",
+    SUBSTR(ROWID, 12, 6) AS "Block ID",
+    SUBSTR(ROWID, 19, 3) AS "Row Number",
+    Id, 
+    Sstring
+FROM 
+    SAS_T1 
+WHERE 
+    ROWNUM <= 5;
+--task13
+SELECT 
+    Id,
+    Sstring,
+    ORA_ROWSCN AS "RowSCN",
+    SCN_TO_TIMESTAMP(ORA_ROWSCN) AS "SCN Timestamp"
+FROM 
+    SAS_T1 
+WHERE 
+    ROWNUM <= 5;

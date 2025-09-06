@@ -1,0 +1,27 @@
+.grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 4em;
+    grid-gap: 5px;
+    height: 90vh;
+    width: 100%;
+}
+
+.row{
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    grid-gap: 5px;
+}
+
+.header{
+    font-size: large;
+    writing-mode: vertical-lr;
+    text-orientation: upright;
+}
+
+
+
+.br{
+    border: 2px solid black;
+    text-align: center;
+    font-size: 2em;
+}

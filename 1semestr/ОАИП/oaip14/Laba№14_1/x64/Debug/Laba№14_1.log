@@ -1,0 +1,5 @@
+﻿  Source.cpp
+D:\labs\ОАИП\oaip14\Laba№14_1\Source.cpp(3,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\oaip14\Laba№14_1\Source.cpp(5,33): warning C4101: column: неиспользованная локальная переменная
+D:\labs\ОАИП\oaip14\Laba№14_1\Source.cpp(5,28): warning C4101: min: неиспользованная локальная переменная
+  Laba№14_1.vcxproj -> D:\labs\ОАИП\oaip14\Laba№14\x64\Debug\Laba№14_1.exe

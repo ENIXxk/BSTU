@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>radiysu</title>
+</head>
+<body>
+    <input type="button" value="Радиус" onclick="radius()">
+</body>
+<script>
+    function radius(){
+        let a_1 = prompt('Введите значение a', 'a');
+        let b_1 = prompt('Введите значение b', 'b');
+        let radius;
+        document.write('<table border ="1">');
+        document.write('<tr>')
+        document.write('<th>Радиус</th>');
+        document.write('<th>Площадь круга</th>')
+        document.write('<th>Длина окружности</th>');
+        document.write('</tr>');
+        document.write('<tr>')           
+        i = a_1;
+        do{
+            document.write('<td>', i, '</td>')
+        }
+        while(i <= b_1);
+        document.write('</tr>')
+        }   
+        document.write('</table>');  
+</script>
+</html>

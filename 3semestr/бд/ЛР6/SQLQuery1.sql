@@ -1,0 +1,10 @@
+use UNIVER;
+SELECT AUDITORIUM.AUDITORIUM_TYPE as [тип аудитории],
+max(AUDITORIUM.AUDITORIUM_CAPACITY)[максимальна€ вместимость],
+min(AUDITORIUM.AUDITORIUM_CAPACITY)[минимальна€ вместимость],
+avg(AUDITORIUM.AUDITORIUM_CAPACITY)[средн€€ вместимость],
+sum(AUDITORIUM.AUDITORIUM_CAPACITY)[суммарна€ вместимость],
+count(AUDITORIUM.AUDITORIUM_TYPE)[общее количество аудиторий данного типа]
+from AUDITORIUM inner join AUDITORIUM_TYPE
+on AUDITORIUM.AUDITORIUM_TYPE = AUDITORIUM_TYPE.AUDITORIUM_TYPE 
+group by AUDITORIUM.AUDITORIUM_TYPE

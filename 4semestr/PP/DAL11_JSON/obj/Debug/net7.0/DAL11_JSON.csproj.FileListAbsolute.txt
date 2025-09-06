@@ -1,0 +1,17 @@
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\DAL11_JSON.deps.json
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\DAL11_JSON.dll
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\DAL11_JSON.pdb
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.AssemblyInfoInputs.cache
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.AssemblyInfo.cs
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.dll
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\refint\DAL11_JSON.dll
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.pdb
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\ref\DAL11_JSON.dll
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\GREPO.dll
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\REPO11.dll
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\GREPO.pdb
+D:\labs\4semestr\PP\DAL11_JSON\bin\Debug\net7.0\REPO11.pdb
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.csproj.AssemblyReference.cache
+D:\labs\4semestr\PP\DAL11_JSON\obj\Debug\net7.0\DAL11_JSON.csproj.Up2Date

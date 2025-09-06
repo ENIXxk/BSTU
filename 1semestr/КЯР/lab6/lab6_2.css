@@ -1,0 +1,45 @@
+#firstdiv{
+    display: inline-block;
+    background: linear-gradient(to bottom, blue, red);
+    height: 60px;
+    width: 60px;
+}
+#seconddiv{
+    display: inline-block;
+    background: repeating-linear-gradient(45deg, red, red 3px, blue 3px, blue 6px);
+    height: 60px;
+    width: 60px;
+}
+#thirddiv{
+    display: inline-block;
+    background: radial-gradient(circle at 50% 50%, yellow, green);
+    height: 60px;
+    width: 60px;
+}
+#fourthdiv{
+    display: inline-block;
+    background: repeating-radial-gradient(circle at 50% 50%, yellow, yellow 3px, green 3px, green 6px);;
+    height: 60px;
+    width: 60px;
+}
+#fifthdiv{
+    display: inline-block;
+    background-image: radial-gradient(circle at 50% 50%, yellow, green, transparent),
+                      linear-gradient(to bottom, blue, rgb(184, 43, 255));         
+    height: 60px;
+    width: 60px;
+}
+#sixthdiv{
+    display: inline-block;
+    background-image: linear-gradient(to right, yellow, green, transparent),
+                      linear-gradient(to bottom, black, white 45%, white 60%, blue 70%, blue 80%,  fuchsia 90%);
+    width: 60px;
+    height: 60px;
+}
+img{
+    width: 500px;
+    height: 500px;
+}
+.image{
+    text-align: center;
+}

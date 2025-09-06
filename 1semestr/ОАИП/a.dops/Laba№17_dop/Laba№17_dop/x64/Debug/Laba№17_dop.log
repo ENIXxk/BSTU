@@ -1,0 +1,4 @@
+﻿  Source.cpp
+D:\labs\ОАИП\a.dops\Laba№17_dop\Laba№17_dop\Source.cpp(6,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№17_dop\Laba№17_dop\Source.cpp(14,25): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Laba№17_dop.vcxproj -> D:\labs\ОАИП\a.dops\Laba№17_dop\Laba№17_dop\x64\Debug\Laba№17_dop.exe

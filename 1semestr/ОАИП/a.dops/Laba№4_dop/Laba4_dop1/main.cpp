@@ -1,0 +1,21 @@
+//var 4
+#include <iostream>
+#include <iomanip>
+using namespace std;
+void main() {
+	setlocale(LC_CTYPE, "Russian");
+	char c, probel = ' ';
+	cout << "Введите символ "; cin >> c;
+	cout << setw(30) << setfill(probel) << probel;
+	cout << setw(4) << setfill(c) << c << endl;
+	cout << setw(28) << setfill(probel) << probel;
+	cout << setw(8) << setfill(c) << c <<  endl;
+	cout << setw(26) << setfill(probel) << probel;
+	cout << setw(12) << setfill(c) << c << endl;
+	cout << setw(26) << setfill(probel) << probel;
+	cout << setw(12) << setfill(c) << c << endl;
+	cout << setw(28) << setfill(probel) << probel;
+	cout << setw(8) << setfill(c) << c << endl;
+	cout << setw(30) << setfill(probel) << probel;
+	cout << setw(4) << setfill(c) << c << endl;
+}

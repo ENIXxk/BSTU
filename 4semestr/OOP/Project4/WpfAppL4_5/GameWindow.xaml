@@ -1,0 +1,214 @@
+﻿<Window x:Class="WpfAppL4_5.GameWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfAppL4_5"
+        mc:Ignorable="d"
+        Icon="/Icons/joystick-game-sport-technology_138676-2045.ico"
+        Title="GameWindow" Height="600" Width="1000">
+    <Window.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Resources/CommonStyles.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+        </ResourceDictionary>
+    </Window.Resources>
+
+    <Grid Background="{DynamicResource BackgroundColor}">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Левая панель -->
+        <Border Grid.Column="0" 
+            Background="{DynamicResource SecondaryColor}">
+
+            <!-- Заголовок "Game Store" -->
+            <StackPanel>
+                <Border HorizontalAlignment="Center"
+                    VerticalAlignment="Top"
+                    Background="{DynamicResource AccentColor}"
+                    CornerRadius="30"
+                    Width="140"
+                    Height="90"
+                    Margin="0,20,0,30">
+                    <Label Content="Game &#xA;Store"
+                       HorizontalAlignment="Center"
+                       VerticalAlignment="Center"
+                       FontFamily="Bahnschrift SemiBold"
+                       FontSize="28"
+                       FontWeight="Bold"
+                       Foreground="White"
+                       Background="Transparent"/>
+                </Border>
+
+                <!-- Кнопки навигации -->
+                <StackPanel VerticalAlignment="Top" HorizontalAlignment="Center" Margin="0,20,0,0">
+                    <Button Content="{DynamicResource All}" Style="{DynamicResource RoundedButtonStyle}" Click="ToAllButton_Click"/>
+                    <Button Content="{DynamicResource Favorites}" Style="{DynamicResource RoundedButtonStyle}" Click="ToFavButton_Click"/>
+                    <Button Content="{DynamicResource Home}" Style="{DynamicResource RoundedButtonStyle}" Click="ToHomeButton_Click"/>
+                    <Button Content="{DynamicResource Profile}" Style="{DynamicResource RoundedButtonStyle}" Click="ToProfileButton_Click"/>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+
+        <!-- Основной контент -->
+        <Grid Grid.Column="1">
+            <Border Panel.ZIndex="0" Margin="0">
+                <Border.Background>
+                    <ImageBrush ImageSource="D:/labs/4semestr/OOP/Project4/Assets/istockphoto-1560833158-612x612.jpg" 
+                           Stretch="UniformToFill"/>
+                </Border.Background>
+                <Border.Effect>
+                    <BlurEffect Radius="190"/>
+                </Border.Effect>
+            </Border>
+
+            <!-- Детали игры -->
+            <Grid Margin="20">
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Изображение и описание -->
+                <Grid Grid.Row="0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Изображение игры -->
+                    <Border Grid.Column="0" 
+                            Width="350" 
+                            Height="250" 
+                            CornerRadius="12" 
+                            BorderBrush="#99FFFFFF" 
+                            BorderThickness="2" 
+                            Effect="{DynamicResource ShadowEffect}"
+                            Margin="0,0,20,0">
+                        <Image Source="{Binding ImageSource}" Stretch="UniformToFill"/>
+                    </Border>
+
+                    <!-- Описание игры -->
+                    <Border Grid.Column="1" 
+                            Background="#99000000" 
+                            CornerRadius="12" 
+                            BorderBrush="#99FFFFFF" 
+                            BorderThickness="1"
+                            Padding="15">
+                        <StackPanel>
+                            <TextBlock Text="{Binding FullName}"
+                                       FontSize="24"
+                                       Foreground="White"
+                                       FontWeight="Bold"
+                                       Margin="0,0,0,10"/>
+
+                            <ScrollViewer Height="180" VerticalScrollBarVisibility="Auto">
+                                <TextBlock Text="{Binding Description}"
+                                           FontSize="16"
+                                           Foreground="White"
+                                           TextWrapping="Wrap"
+                                           Margin="0,0,5,0"/>
+                            </ScrollViewer>
+                        </StackPanel>
+                    </Border>
+                </Grid>
+
+                <!-- Дополнительная информация о игре -->
+                <Grid Grid.Row="1" Margin="0,20,0,0">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="*"/>
+                        <ColumnDefinition Width="*"/>
+                    </Grid.ColumnDefinitions>
+
+                    <!-- Левая колонка с информацией -->
+                    <Border Grid.Column="0" 
+                            Background="#99000000" 
+                            CornerRadius="12" 
+                            BorderBrush="#99FFFFFF" 
+                            BorderThickness="1"
+                            Padding="15"
+                            Margin="0,0,10,0">
+                        <StackPanel>
+                            <TextBlock Text="{DynamicResource MainGameInfo}" 
+                                       FontSize="20" 
+                                       Foreground="White" 
+                                       FontWeight="Bold"
+                                       Margin="0,0,0,15"/>
+
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                </Grid.RowDefinitions>
+
+                                <TextBlock Grid.Row="0" Grid.Column="0" Text="{DynamicResource GameCountry}" Style="{DynamicResource InfoLabelStyle}"/>
+                                <TextBlock Grid.Row="0" Grid.Column="1" Text="{Binding CountryOfOrigin}" Style="{DynamicResource InfoLabelStyle}"/>
+
+                                <TextBlock Grid.Row="1" Grid.Column="0" Text="{DynamicResource Category}" Style="{DynamicResource InfoLabelStyle}"/>
+                                <TextBlock Grid.Row="1" Grid.Column="1" Text="{Binding Category}" Style="{DynamicResource InfoLabelStyle}"/>
+
+                                <TextBlock Grid.Row="2" Grid.Column="0" Text="{DynamicResource Size}" Style="{DynamicResource InfoLabelStyle}"/>
+                                <TextBlock Grid.Row="2" Grid.Column="1" Text="{Binding Size}" Style="{DynamicResource InfoLabelStyle}"/>
+
+                                <TextBlock Grid.Row="3" Grid.Column="0" Text="{DynamicResource Rate}" Style="{DynamicResource InfoLabelStyle}"/>
+                                <StackPanel Grid.Row="3" Grid.Column="1" Orientation="Horizontal">
+                                    <TextBlock Text="★" Foreground="Gold" FontSize="16"/>
+                                    <TextBlock Text="{Binding Rating}" Style="{DynamicResource InfoLabelStyle}" Margin="5,5,0,5"/>
+                                </StackPanel>
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- Правая колонка с информацией и кнопкой покупки -->
+                    <Border Grid.Column="1" 
+                            Background="#99000000" 
+                            CornerRadius="12" 
+                            BorderBrush="#99FFFFFF" 
+                            BorderThickness="1"
+                            Padding="15"
+                            Margin="10,0,0,0">
+                        <Grid>
+                            <Grid.RowDefinitions>
+                                <RowDefinition Height="*"/>
+                                <RowDefinition Height="Auto"/>
+                            </Grid.RowDefinitions>
+
+                            <StackPanel Grid.Row="0">
+                                <TextBlock Text="{DynamicResource Price}" 
+                                           FontSize="20" 
+                                           Foreground="White" 
+                                           FontWeight="Bold"
+                                           Margin="0,0,0,10"/>
+                                <TextBlock Text="{Binding Price, StringFormat=C}"
+                                           FontSize="32"
+                                           Foreground="#4CAF50"
+                                           FontWeight="Bold"
+                                           Margin="0,10,0,0"/>
+                            </StackPanel>
+
+                            <Button Grid.Row="1" 
+                                    Content="{DynamicResource AddToFavBtn}" 
+                                    Style="{DynamicResource RoundedButtonStyle}"
+                                    Width="200"
+                                    Height="50"
+                                    FontSize="18"
+                                    Margin="0,20,0,0"
+                                    HorizontalAlignment="Center"
+                                    Click="AddToFavButton_Click"/>
+                        </Grid>
+                    </Border>
+                </Grid>
+            </Grid>
+        </Grid>
+    </Grid>
+</Window>

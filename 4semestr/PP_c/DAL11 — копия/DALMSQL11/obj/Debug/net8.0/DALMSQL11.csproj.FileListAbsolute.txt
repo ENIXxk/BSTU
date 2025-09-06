@@ -1,0 +1,15 @@
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\bin\Debug\net8.0\DALMSQL11.deps.json
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\bin\Debug\net8.0\DALMSQL11.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\bin\Debug\net8.0\DALMSQL11.pdb
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\bin\Debug\net8.0\REPO11.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\bin\Debug\net8.0\REPO11.pdb
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.csproj.AssemblyReference.cache
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.AssemblyInfoInputs.cache
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.AssemblyInfo.cs
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.csproj.Up2Date
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\refint\DALMSQL11.dll
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\DALMSQL11.pdb
+D:\labs\4semestr\PP_c\DAL11 — копия\DALMSQL11\obj\Debug\net8.0\ref\DALMSQL11.dll

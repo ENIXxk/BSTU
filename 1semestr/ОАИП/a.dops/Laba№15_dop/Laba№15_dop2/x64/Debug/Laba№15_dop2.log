@@ -1,0 +1,6 @@
+﻿  Source.cpp
+D:\labs\ОАИП\a.dops\Laba№15_dop\Laba№15_dop2\Source.cpp(59,13): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№15_dop\Laba№15_dop2\Source.cpp(73,11): warning C4244: =: преобразование "int" в "float", возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№15_dop\Laba№15_dop2\Source.cpp(33,9): warning C4101: n: неиспользованная локальная переменная
+D:\labs\ОАИП\a.dops\Laba№15_dop\Laba№15_dop2\Source.cpp(83,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Laba№15_dop2.vcxproj -> D:\labs\ОАИП\a.dops\Laba№15_dop\Laba№15_dop\x64\Debug\Laba№15_dop2.exe

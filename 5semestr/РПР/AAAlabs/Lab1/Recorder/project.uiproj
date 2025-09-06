@@ -1,0 +1,6 @@
+{
+  "Name": "Recorder",
+  "ProjectType": "Process",
+  "Description": "Recorder to notebook",
+  "MainFile": "Main.xaml"
+}

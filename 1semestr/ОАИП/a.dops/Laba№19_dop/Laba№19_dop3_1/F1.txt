@@ -1,0 +1,6 @@
+Line ending with a
+Not ending with 'a'
+Another line without 'a'
+Ending with a
+This line does not end with 'a'
+Ending with a as well

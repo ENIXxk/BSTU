@@ -1,0 +1,3 @@
+﻿  Source.cpp
+D:\labs\ОАИП\a.dops\Laba№19_dop\Laba№19_dop3_0\Source.cpp(50,26): warning C4477: "fscanf": в строке форматирования "%ls" требуется аргумент типа "wchar_t *", но вариативный аргумент "1" имеет тип "int *"
+  Laba№19_dop3_0.vcxproj -> D:\labs\ОАИП\a.dops\Laba№19_dop\Laba№19_dop1_0\x64\Debug\Laba№19_dop3_0.exe

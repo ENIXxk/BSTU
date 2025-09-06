@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>syap4</title>
+</head>
+<body>
+    <input type="button" value="Gruppa" onclick="task_1()" />
+    <input type="button" value="Student" onclick="task_2()" />
+    <input type="button" value="delete" onclick="task_3_0()" />
+    <input type="button" value="in" onclick="task_3_1()" />
+    <input type="button" value="instanseof" onclick="task_3_2()" />
+</body>
+<script>
+    function task_1(){
+        let Gruppa = {quantity: 29};
+        let k = parseInt(prompt("Введите k", "k"));
+        Gruppa.add_stud = function(){
+            return this.quantity + k;
+        }
+        Gruppa.sub_stud = function(){
+            return this.quantity - k;
+        }
+       
+        let gr1 = Gruppa.sub_stud();
+        let gr2 = Gruppa.add_stud();
+        console.log("Function add_stud: " + gr1);
+        console.log("Function sub_stud: " + gr2);
+        let gr3 = Gruppa.quantity;
+        console.log("original quantity: " + gr3);
+        
+    }
+
+    class Student{
+        constructor(name, surname, physics, math, computer_science){
+            this.name = name;
+            this.surname = surname;
+            this.physics = physics;
+            this.math = math;
+            this.computer_science = computer_science; 
+        }
+        full_name(){
+            alert(this.name + " " + this.surname);
+        }
+        getsr_ball(){
+            return (this.physics + this.math + this.computer_science) / 3;
+        }
+        
+    }
+    // Student.first_name = "Александр";
+    // Student.second_name = "Шмат";
+    // Student.physics = 9;
+    // Student.math = 9;
+    // Student.computer_science = 10;
+    // Student.sr_ball = (Student.physics + Student.math + Student.computer_science) / 3;
+    // Student.mood= "ok";
+    // function task_2(){
+    //     alert(Student.first_name + " " +  Student.second_name);
+    //     document.write("Физика: " + Student.physics," ", "Математика: " + Student.math, " ", "Информатика: "
+    //     + Student.computer_science, " ", "Средний балл: " + parseInt(Student.sr_ball))
+    //     let student1 = new Object();
+    //     let student2 = new Object();
+    //     let student3 = new Object();
+    //     student1 = Student;
+    //     student2 = Student;
+    //     student3 = Student;
+    //     console.log(student1);
+    //     console.log(student2);
+    //     console.log(student3);
+    // }
+    function task_2(){
+        let student1 = new Student("Алла", "Алло", 9, 5, 10)
+        student1.full_name();
+        document.write("средний балл: " + student1.getsr_ball())
+    }
+    function task_3_0(){
+        arr_0 = [1, 2, 3, 4, 5, 6, 7]
+        arr_0_copy = [...arr_0]
+        delete arr_0_copy[3]
+        console.log(arr_0 + " ==> " + arr_0_copy)
+        console.log(arr_0.length + " ==> " + arr_0_copy.length)
+    }
+    function task_3_1(){
+        start_arr = ["zero", "one", "two", "three"]
+        console.log(2 in start_arr)
+    }
+    function task_3_2(){
+        console.log(Student instanceof Array)
+        console.log(Student instanceof Object)
+        console.log(Student instanceof String)
+    }
+</script>
+</html>

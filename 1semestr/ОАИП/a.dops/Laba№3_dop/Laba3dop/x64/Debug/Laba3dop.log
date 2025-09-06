@@ -1,0 +1,4 @@
+﻿  main.cpp
+D:\labs\ОАИП\a.dops\Laba№3_dop\Laba3dop\main.cpp(4,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\a.dops\Laba№3_dop\Laba3dop\main.cpp(5,27): warning C4305: инициализация: усечение из "double" в "float"
+  Laba3dop.vcxproj -> D:\labs\ОАИП\a.dops\Laba№3_dop\Laba3dop\x64\Debug\Laba3dop.exe

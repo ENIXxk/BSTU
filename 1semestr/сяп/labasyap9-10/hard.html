@@ -1,0 +1,71 @@
+<html>
+<head>
+    <title>Document</title>
+</head>
+<style>
+    #some_image{
+        position: absolute;
+    }
+    #just_text{
+        position: absolute;
+    }
+</style>
+<body id="mybody" onmousemove="body_func()" onmouseup="body_func_off()">
+    <textarea id="just_text" ondblclick="drag()">Как уже неоднократно упомянуто, представители современных социальных резервов, инициированные
+        исключительно синтетически, превращены в посмешище, хотя само их существование приносит несомненную
+        пользу обществу. Таким образом, повышение уровня гражданского сознания представляет собой интересный
+        эксперимент проверки анализа существующих паттернов поведения. Ясность нашей позиции очевидна: современная
+        методология разработки создаёт необходимость включения в производственный план целого ряда внеочередных
+        мероприятий с учётом комплекса инновационных методов управления процессами.
+    </textarea>
+    <img src="gettyimages-1494225829-612x612.jpg" id="some_image" ondragstart="drag_start()">
+</body>
+<script>
+    flag = false;
+    var id_of_img = "";
+    function drag_start(){
+        flag = true;
+        id_of_img = event.srcElement.id;
+    }
+    function body_func(){
+        if(flag){
+            document.all[id_of_img].style.top = event.clientY;
+            document.all[id_of_img].style.left = event.clientX;
+        }
+    }
+    function body_func_off(){
+        flag = false;
+    }
+    /////////////////////////////////////////////
+    function resize_text(){
+        var y, size, idtxt, idtext;
+        for(i = 0; i < document.all.length; i++){
+            if(document.all[i].tagName = 'textarea'){
+                idtext = document.all[i].id;
+                y = parseInt(document.all[idtext].style.top);
+                size = Math.min(y, 800);
+                size = Math.max(size, 60);
+                document.all[idtext].style.width = size;
+                document.all[idtext].style.height = 0.8*size;
+                document.all[idtext].style.zIndex = у;
+                document.all[idtext].style.fontSize = Math.max(2, y/10);
+            }
+        }
+    }
+    var flagt = false;
+    resize_text();
+    var id_txt = "";
+    function drag(){
+        flagt = !flagt;
+        id_txt = event.srcElement.id;
+        body_func();
+        if(flagt){
+            document.all[id_img].style.top = event.clientY;
+            document.all[id_img].style.left = event.clientX;
+            resize_text();
+        }
+    }
+    body_func_off();
+    
+</script>
+</html>

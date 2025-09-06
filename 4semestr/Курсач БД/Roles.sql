@@ -1,0 +1,64 @@
+USE TransportApp;
+--==РОЛИ==
+
+--АДМИН
+CREATE ROLE Admin;
+GRANT SELECT, UPDATE, INSERT, DELETE ON Users TO Admin;
+GRANT SELECT, UPDATE ON Roles TO Admin;
+GRANT SELECT, UPDATE, INSERT ON Complaints TO Admin;
+GRANT SELECT ON Reviews TO Admin;
+GRANT SELECT, UPDATE, INSERT, DELETE ON Transport_offers TO Admin;
+GRANT SELECT, INSERT ON Notifications TO Admin;
+GRANT SELECT, UPDATE, INSERT ON Support_tickets TO Admin;
+GRANT SELECT ON Messages TO Admin;
+GRANT SELECT, UPDATE ON Payments TO Admin;
+
+--ПОСТАВЩИК
+CREATE ROLE Supplier;
+GRANT SELECT, INSERT, UPDATE ON Transport_offers TO Supplier;
+GRANT SELECT, INSERT ON Reviews TO Supplier;
+GRANT SELECT, UPDATE ON Companies TO Supplier;
+GRANT INSERT ON Transport_documents TO Supplier;
+GRANT SELECT, INSERT ON Notifications TO Supplier;
+GRANT SELECT ON Payments TO Supplier;
+
+--ПОЛЬЗОВАТЕЛЬ
+CREATE ROLE UserR;
+GRANT SELECT, INSERT, UPDATE ON Reviews TO UserR;
+GRANT INSERT ON Complaints TO UserR;
+GRANT SELECT, INSERT ON Messages TO UserR;
+GRANT INSERT ON Payments TO UserR;
+GRANT SELECT ON Notifications TO UserR;
+GRANT SELECT ON Transport_offers TO UserR;
+GRANT INSERT ON Support_tickets TO UserR;
+
+-- ПОДДЕРЖКА
+CREATE ROLE SupportAgent;
+GRANT SELECT, UPDATE ON Complaints TO SupportAgent;
+GRANT SELECT, INSERT, UPDATE ON Support_tickets TO SupportAgent;
+GRANT SELECT ON Messages TO SupportAgent;
+GRANT SELECT, INSERT ON Notifications TO SupportAgent;
+
+-- Администратор
+CREATE LOGIN ADMIN1 WITH PASSWORD = 'StrongPass123!';
+CREATE USER ADMIN1 FOR LOGIN ADMIN1;
+ALTER ROLE Admin ADD MEMBER ADMIN1;
+
+-- Поставщик
+CREATE LOGIN SUPPLIER1 WITH PASSWORD = 'StrongPass123!';
+CREATE USER SUPPLIER1 FOR LOGIN SUPPLIER1;
+ALTER ROLE Supplier ADD MEMBER SUPPLIER1;
+
+-- Пользователь
+CREATE LOGIN USER1 WITH PASSWORD = 'StrongPass123!';
+CREATE USER USER1 FOR LOGIN USER1;
+ALTER ROLE UserR ADD MEMBER USER1;
+
+-- Сотрудник поддержки
+CREATE LOGIN SUPPORT1 WITH PASSWORD = 'StrongPass123!';
+CREATE USER SUPPORT1 FOR LOGIN SUPPORT1;
+ALTER ROLE SupportAgent ADD MEMBER SUPPORT1;
+
+--==ТЕХНОЛОГИЯ==
+
+

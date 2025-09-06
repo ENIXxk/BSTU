@@ -1,0 +1,34 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                    xmlns:system="clr-namespace:System;assembly=mscorlib">
+
+    <system:String x:Key="LabelMain">Популярные Игры Во Всем Мире</system:String>
+    <system:String x:Key="Profile">Профиль</system:String>
+    <system:String x:Key="All">Каталог</system:String>
+    <system:String x:Key="Favorites">Избранное</system:String>
+    <system:String x:Key="Home">Главная</system:String>
+    <system:String x:Key="Sort">Сортировка</system:String>
+    <system:String x:Key="CountryOfOrigin">Страна</system:String>
+    <system:String x:Key="Category">Категория</system:String>
+    <system:String x:Key="Authorization">Авторизация</system:String>
+    <system:String x:Key="Registration">Регистрация</system:String>
+    <system:String x:Key="ToAuthBtn">Вход</system:String>
+    <system:String x:Key="MainGameInfo">Основная инйормация</system:String>
+    <system:String x:Key="GameCountry">Страна</system:String>
+    <system:String x:Key="Size">Размер</system:String>
+    <system:String x:Key="Rate">Оценка</system:String>
+    <system:String x:Key="Price">Цена</system:String>
+    <system:String x:Key="AddToFavBtn">В ИЗБРАННОЕ</system:String>
+    <system:String x:Key="Email">Почта</system:String>
+    <system:String x:Key="Name">Имя</system:String>
+    <system:String x:Key="Surname">Фаимилия</system:String>
+    <system:String x:Key="ToEdit">Редактировать</system:String>
+    <system:String x:Key="PhoneNum">Номер телефона</system:String>
+    <system:String x:Key="ToExit">Выйти</system:String>
+    <system:String x:Key="ToSave">Сохранить</system:String>
+    <system:String x:Key="ThemeLabel">Тема</system:String>
+    <system:String x:Key="LightTheme">Светлая</system:String>
+    <system:String x:Key="DarkTheme">Темная</system:String>
+    <system:String x:Key="RedTheme">Красная</system:String>
+    <system:String x:Key="BrightTheme">Яркая</system:String>
+</ResourceDictionary>

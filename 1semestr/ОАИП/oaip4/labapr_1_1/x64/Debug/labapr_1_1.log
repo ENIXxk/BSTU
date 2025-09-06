@@ -1,0 +1,7 @@
+﻿  mainn_0.cpp
+D:\labs\ОАИП\oaip4\labapr_1_1\mainn_0.cpp(3,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\oaip4\labapr_1_1\mainn_0.cpp(5,10): warning C4473: "scanf_s": передано недостаточно аргументов для строки формата
+D:\labs\ОАИП\oaip4\labapr_1_1\mainn_0.cpp(5,10): message : заполнители и их параметры ожидают переменное число аргументов в количестве 2, но было предоставлено 1
+D:\labs\ОАИП\oaip4\labapr_1_1\mainn_0.cpp(5,10): message : отсутствующий вариативный аргумент "2" требуется для строки форматирования "%c"
+D:\labs\ОАИП\oaip4\labapr_1_1\mainn_0.cpp(5,10): message : этот аргумент используется в качестве размера буфера
+  labapr_1_1.vcxproj -> D:\labs\ОАИП\oaip4\Shmatlab№4\x64\Debug\labapr_1_1.exe

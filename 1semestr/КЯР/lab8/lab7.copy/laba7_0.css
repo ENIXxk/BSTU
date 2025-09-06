@@ -1,0 +1,91 @@
+.nav{
+    display: block;
+    list-style: none;
+    float: top center;
+    background-color: aquamarine;
+    text-align: center;
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+.nav li{
+    position: relative;
+    display: inline-block;
+    margin: auto;
+    padding: 40px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: large;
+}
+
+/* laba7!!!!! */
+#row_of_imgs{
+    margin-bottom: 150px;
+}
+figure{
+    display: inline-block;
+    margin-right: 50px;
+    padding: 0px;
+}
+figure img{
+    width: 250px;
+    height: 200px;
+}
+#row_of_imgs .first_img img:hover{
+    transform: scale(0.5);
+}
+#row_of_imgs .second_img img:hover{
+    transform: rotate(45deg);
+}
+#row_of_imgs .third_img img:hover{
+    transform: translate(50px, 0px);
+}
+#row_of_imgs .fourth_img img:hover{
+    transform: skew(-20deg);
+}
+/* fff */
+#second_row_of_imgs figure{
+    perspective: 1500px;
+}
+#second_row_of_imgs .first_img img{
+    transform: rotateX(40deg);
+}
+#second_row_of_imgs .second_img img{
+    transform: rotateY(40deg);
+}
+#second_row_of_imgs .third_img img{
+    transform: rotateX(-40deg);
+}
+#second_row_of_imgs .fourth_img img{
+    transform: rotateY(-40deg);
+}
+/* fff */
+#buttons input[type="button"] {
+    width: 300px;
+    height: 100px;
+    margin-right: 50px;
+}
+.button1:hover{
+    background-color: black;
+    color: white;
+}
+.button2:hover{
+    border: 10px solid red;
+    outline: 15px solid yellow;
+}
+.button3:hover{
+    border-inline: 15px solid blue;
+}
+.button4:hover{
+    background-image: radial-gradient( yellow, fuchsia, cyan);
+}
+/* fff */
+.header{
+    text-align: center;
+    animation: header_anim 5s infinite;
+}
+/* @keyframes header_anim{
+    from{opacity: 0%;}
+    to{
+        opacity: 80%;
+    }
+} */

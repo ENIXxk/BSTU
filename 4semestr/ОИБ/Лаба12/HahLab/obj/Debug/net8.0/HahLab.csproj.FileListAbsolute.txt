@@ -1,0 +1,14 @@
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\bin\Debug\net8.0\HahLab.exe
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\bin\Debug\net8.0\HahLab.deps.json
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\bin\Debug\net8.0\HahLab.runtimeconfig.json
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\bin\Debug\net8.0\HahLab.dll
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\bin\Debug\net8.0\HahLab.pdb
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.GeneratedMSBuildEditorConfig.editorconfig
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.AssemblyInfoInputs.cache
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.AssemblyInfo.cs
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.csproj.CoreCompileInputs.cache
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.dll
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\refint\HahLab.dll
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.pdb
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\HahLab.genruntimeconfig.cache
+D:\labs\4semestr\ОИБ\Лаба12\HahLab\obj\Debug\net8.0\ref\HahLab.dll

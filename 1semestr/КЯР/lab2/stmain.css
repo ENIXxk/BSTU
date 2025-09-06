@@ -1,0 +1,22 @@
+h1, h2, h3, h4, h5, h6{
+    color:blueviolet;
+    font-family:'Courier New', Courier, monospace;
+}
+.pod_1{
+    color:red;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18pt;
+}
+.pod_2{
+    color:yellow;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 20pt;
+}
+.pod_3{
+    color:green;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22pt;
+}
+table td{
+    color: red;
+}

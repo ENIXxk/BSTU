@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>laba3</title>
+</head>
+<body>
+    <style> </style>
+    <input type="button" value="Выражения" onclick="arrexpressions()"/>
+    <input type="button" value="Массивы of/from" onclick="arr_forms2()" />
+    <input type="button" value="Массивы с методами" onclick="task4()" />
+    <input type="button" value="ФИО" onclick="task5()" />
+    <input type="button" value="Календарь" onclick="task6()" />
+ </body>
+<script>
+    function arrexpressions(){
+        let expressions = [
+            6 - Math.PI**2 + 3*Math.E**8,
+            2*Math.cos(4) + Math.cos(12) + 8 - Math.E**3,
+            3*Math.sin(9) + Math.log(5) + 9,
+            2*Math.tan(5) + 6 - 3
+        ];
+        let maxx = Math.max(...expressions);
+        alert(maxx);
+        for(i = 0; i <= 3; i++){
+            document.write(expressions[i] + ' ');
+        }
+    }
+    function arr_forms2(){
+        let choice = confirm("Вы хотите использовать Array.from?");
+        if (choice) {
+            let word = prompt("Введите слово для массива", ' ');
+            let arr1 = Array.from(word);
+            console.log(arr1);
+        }
+        if (choice == false){
+            let arr2 = Array.of(2, "word", 'c', undefined);
+            console.log(arr2);
+        }
+    }
+    function task4(){
+        let arr3 = Array.of('pow', 'pop', 'flush', 'shift', 'round', 'floor', 'slice', 'sort');
+        let arr3_0 = [], arr3_1= [];
+        for(i = 0; i <= arr3.length - 1; i++ ){
+            if(arr3[i] in Math){
+                arr3_0.push(arr3[i]);
+            }
+            else{
+                arr3_1.push(arr3[i]);
+            }
+        }
+        arr3_0.push('abs');
+        arr3_1.unshift('concat');
+        document.write('Исходный массив: ' + arr3 + '<br/>');
+        document.write('Массив: ' + arr3_0 + '\n' + '; его длина: ' +  arr3_0.length + '<br/>');  
+        document.write('Массив: ' + arr3_1 + '\n' + 'его длина: ' + arr3_1.length);
+    }
+    function task5(){
+        let fio = String('Шмат Александр Сергеевич');
+        let b = 0;
+        let fioarr = [];
+        document.write(fio + '\n' + 'длина строки: ' + fio.length + '<br />');
+        fioarr.push(fio[b]);
+        for(i = 0; i <=fio.length; i++){
+            if(fio[i] == ' '){
+                b = i + 1
+                fioarr.push(fio[b]);
+            }
+        }
+        document.write(...fioarr);
+        console.log(fio.toUpperCase());
+        console.log(fio.toLowerCase());
+    }
+    function task6(){
+        date = new Date();
+        document.write('<table border = "1" style= "color:#ff0000">')
+        document.write('<tr><td>год</td><td>' + date.getFullYear() + '</td></tr>');
+        document.write('<tr><td>месяц</td><td>' + (date.getMonth() + 1) + '</td></tr>');
+        document.write('<tr><td>день</td><td>' + (date.getDay() + 1) + '</td></tr>');
+        document.write('<tr><td>час</td><td>' + date.getHours() + '</td></tr>');
+        document.write('<tr><td>минуты</td><td>' + date.getMinutes() + '</td></tr>');
+        document.write('<tr><td>секунды</td><td>' + date.getSeconds() + '</td></tr>');
+        document.write('</table>')
+    }
+</script>
+</html>

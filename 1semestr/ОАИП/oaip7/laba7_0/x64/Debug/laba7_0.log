@@ -1,0 +1,7 @@
+﻿  main.cpp
+D:\labs\ОАИП\oaip7\laba7_0\main.cpp(3,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\oaip7\laba7_0\main.cpp(5,13): warning C4305: инициализация: усечение из "double" в "float"
+D:\labs\ОАИП\oaip7\laba7_0\main.cpp(6,20): warning C4305: инициализация: усечение из "double" в "float"
+D:\labs\ОАИП\oaip7\laba7_0\main.cpp(6,26): warning C4305: инициализация: усечение из "double" в "float"
+D:\labs\ОАИП\oaip7\laba7_0\main.cpp(9,11): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  laba7_0.vcxproj -> D:\labs\ОАИП\oaip7\Laba№7\x64\Debug\laba7_0.exe

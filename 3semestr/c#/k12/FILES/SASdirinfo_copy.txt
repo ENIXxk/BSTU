@@ -1,0 +1,3 @@
+D:\labs\3semestr\c#\k12\FILES\SASDestination
+D:\labs\3semestr\c#\k12\FILES\SASFiles
+D:\labs\3semestr\c#\k12\FILES\SASInspect

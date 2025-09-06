@@ -1,0 +1,41 @@
+{
+  "$id": "1",
+  "$values": [
+    {
+      "$id": "2",
+      "name": "Chocolate",
+      "id": 100,
+      "CandName": "Chocolate",
+      "CandId": 100,
+      "Consist": {
+        "$id": "3",
+        "$values": []
+      },
+      "sugar": 40,
+      "weight": 0,
+      "calories": 100,
+      "proteins": 10,
+      "fats": 20,
+      "carbons": 30,
+      "cost": "34 roubles"
+    },
+    {
+      "$id": "4",
+      "name": "Pchelka",
+      "id": 333,
+      "CandName": "Pchelka",
+      "CandId": 333,
+      "Consist": {
+        "$id": "5",
+        "$values": []
+      },
+      "sugar": 42,
+      "weight": 0,
+      "calories": 102,
+      "proteins": 12,
+      "fats": 22,
+      "carbons": 32,
+      "cost": "36 roubles"
+    }
+  ]
+}

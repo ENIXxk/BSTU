@@ -1,0 +1,23 @@
+{
+  "Packages": [
+    {
+      "Package": {
+        "Id": "UiPath.System.Activities",
+        "Version": "[25.8.0]"
+      },
+      "Assemblies": [],
+      "Path": null
+    },
+    {
+      "Package": {
+        "Id": "UiPath.UIAutomation.Activities",
+        "Version": "[25.10.8]"
+      },
+      "Assemblies": [],
+      "Path": null
+    }
+  ],
+  "Conflicts": [],
+  "ResolvedDependencies": {},
+  "AllPackages": []
+}

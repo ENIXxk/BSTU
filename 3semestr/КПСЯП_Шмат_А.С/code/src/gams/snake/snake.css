@@ -1,0 +1,178 @@
+body {
+  background-color: #43523d;
+}
+
+.game-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  height: 95%;
+  background-color: #c7f0d8;
+  border-radius: 10%;
+  
+}
+
+.start-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.title {
+  font-size: 48px;
+  color: #2e865f;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 18px;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.start-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #74a050;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #3a7842;
+}
+
+.restart-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  text-align: center;
+}
+
+.result-text {
+  font-size: 24px;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.restart-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  border: none;
+  border-radius: 10px;
+  background-color: #74a050;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.restart-button:hover {
+  background-color: #3a7842;
+}
+
+.forGB.game-board {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  height: 400px;
+  border: 3px solid red;
+  overflow: hidden;
+}
+
+.forGB {
+  position: relative; 
+  width: 100%; 
+  height: 100%; 
+  margin-left: 10vh;
+  margin-right: 10vh;
+  margin-top: 10px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.controls button {
+  margin: 5px;
+  border: none;
+  border-radius: 10px;
+  text-decoration: none;
+  color: white;
+  background: #74a050;
+  box-shadow: 0 5px 0 #3a7842;
+}
+
+.controls button:hover {
+  background: #3a7842;
+  box-shadow: none;
+  position: relative;
+  top: 5px;
+}
+
+.centered-button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 3vh;
+  padding-bottom: 3vh;
+}
+
+#over-button {
+  font-size: 5vh;
+  width: auto;
+  height: 14vh;
+  border-radius: 5vh;
+  color: white;
+  transition: .2s linear;
+  background: #48b24d;
+  margin-left: 10vh;
+  margin-right: 10vh;
+}
+
+#over-button:hover {
+  box-shadow: 0px -8px 0 #2b7716 inset;
+}
+
+.text {
+  text-align: center;
+}
+
+.start-button,
+.restart-button {
+  padding: 15vh 30vh;
+  font-size: 18px;
+}
+
+.controls button {
+  padding: 10px 20px;
+}
+.menu-return-button {
+  position: absolute;
+  top: 86.5%;
+  right: 10px;
+  padding: 5px 10px;
+  font-size: 14px;
+  border-radius: 5px;
+  background-color: #345634;
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #3a7842;
+  }
+}

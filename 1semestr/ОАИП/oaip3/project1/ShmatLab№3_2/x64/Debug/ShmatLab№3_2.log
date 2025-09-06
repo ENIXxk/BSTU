@@ -1,0 +1,4 @@
+﻿  main_1.cpp
+D:\labs\ОАИП\oaip3\project1\ShmatLab№3_2\main_1.cpp(4,1): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\oaip3\project1\ShmatLab№3_2\main_1.cpp(5,38): warning C4305: инициализация: усечение из "double" в "float"
+  ShmatLab№3_2.vcxproj -> D:\labs\ОАИП\oaip3\project1\x64\Debug\ShmatLab№3_2.exe

@@ -1,0 +1,97 @@
+figure img{
+    width: 250px;
+    height: 200px;
+}
+figure{
+    display: inline-block;
+    perspective: 1500px;
+}
+.first img{
+    transform: rotateY(60deg);
+    animation-name: firstone;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+.second img{
+    transform: rotateY(60deg);
+    position: relative;
+    right: 280px;
+    animation-name: secondone;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+.third img{
+    transform: rotateY(60deg);
+    position: relative;
+    right: 560px;
+    animation-name: thirdone;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+.fourth img{
+    transform: rotateY(60deg);
+    position: relative;
+    right: 840px;
+    animation-name: fourthone;
+    animation-duration: 2s;
+    animation-iteration-count: 1;
+    animation-fill-mode: forwards;
+}
+@keyframes firstone{
+    from{  
+    }
+    to{
+        transform: translate(80px, 300px);
+
+    }
+    50%{
+        transform: translate(540px)
+    }
+}
+@keyframes secondone{
+    from{  
+    }
+    to{
+        transform: translate(320px, 300px);
+        filter: blur(10px);
+    }
+    50%{
+        transform: translate(550px);
+    }
+}
+@keyframes thirdone{
+    from{  
+    }
+    to{
+        transform: translate(560px, 300px);
+        filter: grayscale(1);
+    }
+    50%{
+        transform: translate(560px);
+    }
+}
+@keyframes fourthone{
+    from{  
+    }
+    to{
+        transform: translate(800px, 300px);
+        filter: invert(1);
+    }
+    50%{
+        transform: translate(570px);
+    }
+}
+/* fff */
+.header{
+    text-align: center;
+    animation: header_anim 5s infinite;
+}
+/* @keyframes header_anim{
+    from{opacity: 0%;}
+    to{
+        opacity: 80%;
+    }
+} */

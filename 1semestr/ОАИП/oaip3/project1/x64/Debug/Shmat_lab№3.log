@@ -1,0 +1,6 @@
+﻿  main.cpp
+D:\labs\ОАИП\oaip3\project1\main.cpp(4,1): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\oaip3\project1\main.cpp(5,19): warning C4244: инициализация: преобразование "double" в "float", возможна потеря данных
+D:\labs\ОАИП\oaip3\project1\main.cpp(5,49): warning C4305: инициализация: усечение из "double" в "float"
+D:\labs\ОАИП\oaip3\project1\main.cpp(8,8): warning C4244: =: преобразование "double" в "float", возможна потеря данных
+  Shmat_lab№3.vcxproj -> D:\labs\ОАИП\oaip3\project1\x64\Debug\Shmat_lab№3.exe

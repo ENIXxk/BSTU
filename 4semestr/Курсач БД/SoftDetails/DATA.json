@@ -1,0 +1,36 @@
+[
+  {
+    "ID_SUP": 1,
+    "SupCompanyName": "LLC OOOK",
+    "SupLegalType": "LLC",
+    "SupTaxNumber": "7701234567",
+    "SupLicenseNumber": "LIC-001",
+    "SupLicenseExp": "2025-12-31",
+    "SupAdress": "c. Moscow, st. Pushkins, b.1",
+    "SupFleetSize": 5,
+    "SupInsuranceInfo": "Polis A123",
+    "SupRating": 4.7,
+    "SupJoinedDate": "2024-01-15",
+    "SupDocuments": "license.pdf",
+    "SupContactPhone": "+7-915-000-11-22",
+    "SupContactEmail": "info@oook.ru",
+    "SupEmergencyPhone": "+7-915-000-11-99"
+  },
+  {
+    "ID_SUP": 2,
+    "SupCompanyName": "JSC TRANSPORT",
+    "SupLegalType": "JSC",
+    "SupTaxNumber": "7823456789",
+    "SupLicenseNumber": "LIC-002",
+    "SupLicenseExp": "2026-06-30",
+    "SupAdress": "c. Minsk, st.Sverdlova, b.23",
+    "SupFleetSize": 12,
+    "SupInsuranceInfo": "Polis B456",
+    "SupRating": 4.2,
+    "SupJoinedDate": "2023-11-05",
+    "SupDocuments": "insurance.pdf",
+    "SupContactPhone": "+375336274848",
+    "SupContactEmail": "contact@texpress.by",
+    "SupEmergencyPhone": "+375336724849"
+  }
+]

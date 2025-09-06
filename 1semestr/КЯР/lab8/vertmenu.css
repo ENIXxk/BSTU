@@ -1,0 +1,36 @@
+.text{
+    display: block;
+    font-size: 40px;
+    background-color: antiquewhite;
+    width: 1360px;
+}
+.menu{
+    display: block;
+    list-style: none;
+    float: top;
+}
+aside{
+    display: block;
+    float: right;
+}
+aside .menu li{
+    font-size: larger;
+    padding-bottom: 25px;
+    padding-top: 25px;
+    background-color: rgb(152, 200, 251);
+    border: 3px solid rgb(149, 0, 0);
+    border-collapse: collapse;
+}
+aside .menu li a{
+    color: red;
+    text-decoration: none;
+}
+aside .menu li a:visited{
+    color: #8B0000;
+}
+aside .menu li a:hover{
+    color: green;
+}
+aside .menu li a:active{
+    color: rgb(184, 134, 11);
+}

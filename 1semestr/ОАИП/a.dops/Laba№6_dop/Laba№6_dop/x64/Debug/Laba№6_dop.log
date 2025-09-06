@@ -1,0 +1,5 @@
+﻿  main.cpp
+D:\labs\ОАИП\a.dops\Laba№6_dop\Laba№6_dop\main.cpp(4,13): warning C4326: возвращаемый тип "main" должен быть "int", а не "void"
+D:\labs\ОАИП\a.dops\Laba№6_dop\Laba№6_dop\main.cpp(10,10): warning C4244: +=: преобразование "double" в "float", возможна потеря данных
+D:\labs\ОАИП\a.dops\Laba№6_dop\Laba№6_dop\main.cpp(6,35): warning C4101: P_copy: неиспользованная локальная переменная
+  Laba№6_dop.vcxproj -> D:\labs\ОАИП\a.dops\Laba№6_dop\Laba№6_dop\x64\Debug\Laba№6_dop.exe
